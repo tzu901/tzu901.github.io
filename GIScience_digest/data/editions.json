@@ -1,0 +1,1447 @@
+{
+  "site": {
+    "name": "GIScience Digest & PhD Watch",
+    "name_zh": "GIScience 速報與博士追蹤",
+    "subtitle": {
+      "en": "A journal-style record of the GIScience digest and the PhD advisor & scholarship watch — compiled for a fully funded US PhD starting Fall 2028 in GeoAI, spatial data science, and urban data science.",
+      "zh": "GIScience 速報與博士顧問及獎學金追蹤的期刊式紀錄——為 2028 年秋季入學、美國全額資助博士（GeoAI、空間數據科學、都市數據科學）而編。"
+    },
+    "compiled_timezone": "Asia/Taipei",
+    "cadence": {
+      "digest": { "en": "Every 3 days", "zh": "每 3 天" },
+      "phd_watch": { "en": "Weekly on Mondays", "zh": "每週一" }
+    },
+    "data_format_version": 1
+  },
+  "deadlines": [
+    {
+      "label": { "en": "UCSB Geography PhD (Fall 2027 cycle, fellowship consideration)", "zh": "UCSB 地理博士（2027 秋週期，獎學金審查）" },
+      "date": "2026-12-01",
+      "kind": "phd",
+      "link": "https://www.urbandataresearchlab.org/"
+    },
+    {
+      "label": { "en": "University of Utah, SensLand Lab — fully funded 4-year PhD (remote sensing x GeoAI)", "zh": "猶他大學 SensLand 實驗室——全額資助四年博士（遙感 x GeoAI）" },
+      "date": "2026-12-12",
+      "kind": "phd",
+      "link": "https://www.linkedin.com/posts/yusuf-yakubu-yusuf-057675122_fullyfundedphd-phdposition-universityofutah-activity-7523957744476033024-QfCr"
+    },
+    {
+      "label": { "en": "UW-Madison, SCDM Lab — fully funded PhD (GeoAI x wildfire science x remote sensing)", "zh": "威斯康辛大學麥迪遜分校 SCDM 實驗室——全額資助博士（GeoAI x 野火科學 x 遙感）" },
+      "date": "2026-12-15",
+      "kind": "phd",
+      "link": "https://scdm.geography.wisc.edu/join-the-lab/"
+    },
+    {
+      "label": { "en": "UIUC Geography & GIScience PhD (Fall 2027 cycle)", "zh": "伊利諾大學香檳分校地理與 GIScience 博士（2027 秋週期）" },
+      "date": "2026-12-15",
+      "kind": "phd",
+      "link": "https://ggis.illinois.edu/academics/graduate-programs/apply"
+    },
+    {
+      "label": { "en": "UC Berkeley, City & Regional Planning PhD (Fall 2027 cycle)", "zh": "加州大學柏克萊分校城市與區域規劃博士（2027 秋週期）" },
+      "date": "2026-12-15",
+      "kind": "phd",
+      "link": null
+    },
+    {
+      "label": { "en": "University of Tennessee, Geography — fall-entry materials due (first-round GTA consideration)", "zh": "田納西大學地理系——秋季入學資料截止（首輪助教獎學金審查）" },
+      "date": "2026-12-15",
+      "kind": "phd",
+      "link": "https://geography.utk.edu/graduate/apply/"
+    },
+    {
+      "label": { "en": "University of Washington, Geography PhD (weekday closest to 15 December each year)", "zh": "華盛頓大學地理博士（每年最接近 12 月 15 日的工作日）" },
+      "date": "2026-12-15",
+      "kind": "phd",
+      "link": "https://geography.washington.edu/graduate-programs"
+    },
+    {
+      "label": { "en": "Arizona State University — Presidential Graduate Assistantships in GeoAI (2 PhD positions)", "zh": "亞利桑那州立大學——GeoAI 總統研究生獎學金（2 名博士）" },
+      "date": "2026-12-15",
+      "kind": "phd",
+      "link": "https://sgsup.asu.edu/PGA"
+    },
+    {
+      "label": { "en": "ICC 2027 — International Cartographic Conference, Warsaw — abstracts due", "zh": "ICC 2027 國際製圖學大會（華沙）——摘要截止" },
+      "date": "2026-12-16",
+      "kind": "cfp",
+      "link": "https://icc2027.org/call-for-papers/"
+    },
+    {
+      "label": { "en": "Penn, City & Regional Planning PhD (Fall 2027 cycle)", "zh": "賓夕法尼亞大學城市與區域規劃博士（2027 秋週期）" },
+      "date": "2026-12-16",
+      "kind": "phd",
+      "link": null
+    },
+    {
+      "label": { "en": "AAG 2027 — abstract / session editing deadline (new abstracts closed)", "zh": "AAG 2027——摘要／場次修改截止（新摘要已截止）" },
+      "date": "2026-12-17",
+      "kind": "cfp",
+      "link": "https://aag.secure-platform.com:443/aag2027/page/submissions/guidelines"
+    },
+    {
+      "label": { "en": "ICGDA 2027, Paris — full paper deadline", "zh": "ICGDA 2027（巴黎）——全文截止" },
+      "date": "2026-12-20",
+      "kind": "cfp",
+      "link": "https://www.icgda.org/cfp.html"
+    },
+    {
+      "label": { "en": "Computers, Environment and Urban Systems — special issue: GeoAI and spatial data science for fire research", "zh": "Computers, Environment and Urban Systems 特刊：GeoAI 與空間數據科學於火災研究" },
+      "date": "2026-12-31",
+      "kind": "cfp",
+      "link": "https://www.sciencedirect.com/special-issue/333461/geoai-and-spatial-data-science-for-fire-research"
+    },
+    {
+      "label": { "en": "University of Florida, Chang Zhao Lab — Fall 2027 PhD (GeoAI x carbon-water ecosystem services)", "zh": "佛羅里達大學 Chang Zhao 實驗室——2027 秋博士（GeoAI x 碳水生態系統服務）" },
+      "date": "2026-12-31",
+      "kind": "phd",
+      "link": "https://changzhao-geods.github.io/Ecosystem-Services-GeoAI-Lab/"
+    },
+    {
+      "label": { "en": "Graz University of Technology (TU Graz) — fully funded PhD in GeoAI & GIScience", "zh": "格拉茨工業大學（TU Graz）——全額資助 GeoAI 與 GIScience 博士" },
+      "date": "2026-12-31",
+      "kind": "phd",
+      "link": "https://www.owlindex.com/service-explorer/phd-explorer/details/96b32dd0-8dce-47ed-9501-403c47ea8f38/"
+    },
+    {
+      "label": { "en": "1st International Online Conference on Geomatics (IOCGM 2027) — abstracts due (extended)", "zh": "第一屆國際測繪線上會議（IOCGM 2027）——摘要截止（已延期）" },
+      "date": "2027-01-04",
+      "kind": "cfp",
+      "link": "https://sciforum.net/event/IOCGM2027"
+    },
+    {
+      "label": { "en": "GeoAI 2027, London — workshop / tutorial proposals deadline", "zh": "GeoAI 2027（倫敦）——工作坊／教學提案截止" },
+      "date": "2027-01-08",
+      "kind": "cfp",
+      "link": "https://2027.geoaiconference.org/call-for-papers/"
+    },
+    {
+      "label": { "en": "AGILE 2027, Lund — full paper deadline", "zh": "AGILE 2027（隆德）——全文投稿截止" },
+      "date": "2027-01-10",
+      "kind": "cfp",
+      "link": "https://agile-gi.eu/conference-2027/call-for-papers-2027"
+    },
+    {
+      "label": { "en": "AGILE 2027, Lund — workshop proposals deadline", "zh": "AGILE 2027（隆德）——工作坊提案截止" },
+      "date": "2027-01-10",
+      "kind": "cfp",
+      "link": "https://agile-gi.eu/conference-2027/call-for-papers-2027"
+    },
+    {
+      "label": { "en": "IJHG Paper Competition at AAG 2027 — full manuscript to session organisers", "zh": "IJHG 論文競賽（AAG 2027）——全文交場次主辦人" },
+      "date": "2027-01-15",
+      "kind": "cfp",
+      "link": "https://aag-hmgsg.org/"
+    },
+    {
+      "label": { "en": "ACM Transactions on Spatial Algorithms and Systems — special issue: Research in Industry", "zh": "ACM Transactions on Spatial Algorithms and Systems 特刊：Research in Industry" },
+      "date": "2027-01-15",
+      "kind": "cfp",
+      "link": "https://DLnext.acm.org/journal/tsas/calls-for-papers"
+    },
+    {
+      "label": { "en": "GeoAI 2027, London — extended abstracts due", "zh": "GeoAI 2027（倫敦）——擴展摘要截止" },
+      "date": "2027-01-22",
+      "kind": "cfp",
+      "link": "https://2027.geoaiconference.org/call-for-papers/"
+    },
+    {
+      "label": { "en": "NC State — PhD in Autonomous AI for GIS & Natural-Hazard Simulation (review begins)", "zh": "北卡州立大學——自主 GIS 與自然災害模擬博士（審查開始）" },
+      "date": "2027-02-01",
+      "kind": "phd",
+      "link": "https://giscience.psu.edu/cool_timeline/phd-opportunities-in-autonomous-gis-at-lund-university-and-nc-state-university/"
+    },
+    {
+      "label": { "en": "AGILE 2027, Lund — short paper / poster / abstract deadline", "zh": "AGILE 2027（隆德）——短文／海報／摘要截止" },
+      "date": "2027-02-12",
+      "kind": "cfp",
+      "link": "https://agile-gi.eu/conference-2027/call-for-papers-2027"
+    },
+    {
+      "label": { "en": "Geoinformatics 2027, Lanzhou — abstracts due", "zh": "Geoinformatics 2027（蘭州）——摘要截止" },
+      "date": "2027-03-15",
+      "kind": "cfp",
+      "link": "https://www.cpgis.org/News/ShowContent.aspx?ID=6107"
+    },
+    {
+      "label": { "en": "AGILE 2027 — conference, Lund, Sweden", "zh": "AGILE 2027 研討會（瑞典隆德）" },
+      "date": "2027-06-21",
+      "end_date": "2027-06-24",
+      "kind": "conference",
+      "link": "https://agile-gi.eu/conference-2027/call-for-papers-2027"
+    },
+    {
+      "label": { "en": "Geoinformatics 2027 — conference, Lanzhou", "zh": "Geoinformatics 2027 研討會（蘭州）" },
+      "date": "2027-07-09",
+      "end_date": "2027-07-11",
+      "kind": "conference",
+      "link": "https://www.cpgis.org/News/ShowContent.aspx?ID=6107"
+    },
+    {
+      "label": { "en": "Fulbright Taiwan, Graduate Study Award — Fall 2028 cycle deadline (expected, by annual pattern; unconfirmed)", "zh": "傅爾布萊特台灣學人計畫——2028 秋週期截止（預估，依每年慣例；未確認）" },
+      "date": "2027-08-01",
+      "kind": "funding",
+      "expected": true,
+      "link": "https://www.fulbright.org.tw/graduate-study-grants/"
+    },
+    {
+      "label": { "en": "Transactions in GIS — special issue: Perspectives and Advances in Autonomous GIS", "zh": "Transactions in GIS 特刊：自主 GIS 的觀點與進展" },
+      "date": "2027-10-31",
+      "kind": "cfp",
+      "link": "https://onlinelibrary.wiley.com/page/journal/14679671/call-for-papers/si-2026-001266"
+    },
+    {
+      "label": { "en": "NYU Tandon, Urban Systems PhD — applications due 1 December each year (1 December 2027 expected for Fall 2028)", "zh": "NYU Tandon 都市系統博士——每年 12 月 1 日截止（2028 秋入學預計為 2027 年 12 月 1 日）" },
+      "date": "2027-12-01",
+      "kind": "phd",
+      "expected": true,
+      "link": null
+    },
+    {
+      "label": { "en": "MIT DUSP PhD (Fall 2028 entry) — deadline, 11:59 PM ET", "zh": "MIT DUSP 博士（2028 秋入學）——截止，美東時間 23:59" },
+      "date": "2027-12-15",
+      "kind": "phd",
+      "link": "https://oge.mit.edu/programs/urban-studies-and-planning/"
+    }
+  ],
+  "editions": [
+    {
+      "kind": "digest",
+      "date": "2026-12-10",
+      "title": {
+        "en": "GIScience Digest — 10 December 2026 — Detailed Edition",
+        "zh": "GIScience 速報 — 2026 年 12 月 10 日 — 詳細版"
+      },
+      "summary": {
+        "en": "Coverage: GIScience, GeoAI, autonomous GIS and LLM agents for GIS, spatial statistics, MAUP and spatial fairness, spatial epidemiology (especially dengue), urban mobility, and deep learning for remote sensing. Every number comes from the source abstracts or the digest record of 10 December 2026; where a detail is not stated in the source, it is marked as unavailable rather than guessed.",
+        "zh": "涵蓋範圍：GIScience、GeoAI、自主 GIS 與 LLM 地理資訊代理人、空間統計、MAUP 與空間公平性、空間流行病學（特別是登革熱）、都市移動性，以及遙感深度學習。所有數字均來自原始摘要或 2026 年 12 月 10 日的速報紀錄；來源未提及的細節會標示為「未提供」，不會憑空推測。"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Spatial-Agent: a GeoAI agent grounded in geographic information science theory",
+            "zh": "Spatial-Agent：以空間資訊科學核心理論為基礎的 GeoAI 代理人"
+          },
+          "authors": { "en": "Bao, Yang, Yu, Tang, Mai et al. arXiv:2601.16965", "zh": "Bao、Yang、Yu、Tang、Mai 等。arXiv:2601.16965" },
+          "link": "https://arxiv.org/html/2601.16965v1",
+          "rq": {
+            "en": "Can a GeoAI agent do real spatial computation rather than merely searching for information — that is, can it take a natural-language question and turn it into a genuine spatial analysis workflow?",
+            "zh": "GeoAI 代理人能不能做真正的空間運算，而不只是搜尋資料——也就是能不能把自然語言問題轉換成真正的空間分析流程？"
+          },
+          "gap": {
+            "en": "Existing LLM agents answer geography questions mainly by retrieving text or calling generic tools, and are often criticised for not actually performing spatial reasoning. There was no widely used agent design that structures execution around core concepts from geographic information science itself.",
+            "zh": "既有的 LLM 代理人回答地理問題時主要靠檢索文字或呼叫通用工具，常被批評沒有真正進行空間推理；過去也缺乏以地理資訊科學本身的核心概念來組織執行流程的代理人設計。"
+          },
+          "method": {
+            "en": "The authors parse a natural-language question into a GeoFlow Graph, an execution flow whose nodes are spatial concepts, and run that graph to produce the answer. The system is evaluated on MapEval-API and MapQA.",
+            "zh": "作者將自然語言問題解析為 GeoFlow 圖——一種以空間概念為節點的執行流程——再執行該圖以產生答案，並在 MapEval-API 與 MapQA 上進行評估。"
+          },
+          "result": {
+            "en": "Spatial-Agent clearly outperforms ReAct and Reflexion on MapEval-API and MapQA. Exact accuracy figures are not stated in the source, so no numerical margin is reported here.",
+            "zh": "Spatial-Agent 在 MapEval-API 與 MapQA 上明顯勝過 ReAct 與 Reflexion。來源未提供確切的準確率數字，因此此處不列出具體差距。"
+          },
+          "why": {
+            "en": "This is the most direct answer yet to the criticism that LLM agents \u201conly search and never compute spatially,\u201d and it matters for governed agent workflows: if the agent\u2019s reasoning is structured as an explicit graph of spatial concepts, each step can be inspected, constrained, and audited — which is exactly what a governed dengue-surveillance agent needs.",
+            "zh": "這是目前對「LLM 代理人只會搜尋、不會空間運算」這一批評最直接的回應，對治理型代理人工作流程尤其重要：如果代理人的推理被組織成明確的空間概念圖，每一步都可以被檢查、限制與審計——這正是治理型登革熱監測代理人所需要的。"
+          }
+        },
+        {
+          "title": {
+            "en": "A multi-agent LLM framework for autonomous GIS",
+            "zh": "多智能體 LLM 自主 GIS 框架"
+          },
+          "authors": { "en": "Mansourian & Oucheikh, International Journal of Digital Earth, 2026. DOI: 10.1080/17538947.2026.2633849", "zh": "Mansourian、Oucheikh。International Journal of Digital Earth，2026 年。DOI：10.1080/17538947.2026.2633849" },
+          "link": "https://doi.org/10.1080/17538947.2026.2633849",
+          "rq": {
+            "en": "Can a team of specialised LLM agents, working together, translate natural-language requests into reliable QGIS tool workflows better than a single agent can?",
+            "zh": "由專責分工的 LLM 代理人團隊協作，能否比單一代理人更可靠地把自然語言需求轉換成 QGIS 工具流程？"
+          },
+          "gap": {
+            "en": "Single-agent autonomous GIS systems struggle as tasks grow more complex: one agent must plan, retrieve, execute, and check everything, and errors compound. Multi-agent collaboration had not been shown to beat the single-agent baseline on realistic GIS tool-use tasks.",
+            "zh": "單一代理人的自主 GIS 系統在任務變複雜時表現不佳：一個代理人必須同時負責規劃、檢索、執行與檢查，錯誤容易累積；而多代理人協作此前尚未在真實的 GIS 工具使用任務上證明能勝過單一代理人基準。"
+          },
+          "method": {
+            "en": "The framework combines chain-of-thought reasoning with retrieval-augmented generation across multiple specialised agents that collaborate to convert natural language into QGIS tool workflows.",
+            "zh": "該框架結合思維鏈推理與檢索增強生成，由多個專責代理人協作，把自然語言轉換成 QGIS 工具流程。"
+          },
+          "result": {
+            "en": "On tasks requiring 1\u20132 tools, execution success reached 100% and semantic correctness reached 87.5%, beating the single-agent baseline. Results for tasks requiring more tools are not stated in the source.",
+            "zh": "在需要 1–2 個工具的任務上，執行成功率達 100%，語義正確率達 87.5%，勝過單一代理人基準。需要更多工具的任務結果未見於來源。"
+          },
+          "why": {
+            "en": "It is practical evidence that dividing agent labour — planning, retrieval, execution, checking — improves reliability, a design pattern directly transferable to governed LLM-agent workflows for dengue surveillance, where a wrong tool call can silently produce a wrong map.",
+            "zh": "這是分工能提升可靠性的實務證據——規劃、檢索、執行、檢查分由不同代理人負責，這種設計模式可直接用於登革熱監測的治理型 LLM 代理人工作流程，因為一次錯誤的工具呼叫就可能悄悄產出一張錯誤的地圖。"
+          }
+        },
+        {
+          "title": {
+            "en": "GeoNatureAgent: a pre-deployment evaluation framework and benchmark for tool-using agents",
+            "zh": "GeoNatureAgent：工具型代理人的部署前評估框架與基準"
+          },
+          "authors": { "en": "Diaz-Ireland et al. arXiv:2610.09112 (SIGSPATIAL 2026 workshop)", "zh": "Diaz-Ireland 等。arXiv:2610.09112（SIGSPATIAL 2026 工作坊）" },
+          "link": "https://arxiv.org/html/2610.09112v1",
+          "rq": {
+            "en": "How well do today\u2019s tool-using LLM agents actually perform on realistic geospatial work, and can we measure that before deploying them?",
+            "zh": "現今的工具型 LLM 代理人在真實的地理空間工作上表現如何？我們能否在部署之前就加以衡量？"
+          },
+          "gap": {
+            "en": "General GIS benchmarks reward partial success, so they overstate how ready an agent is for real deployment, where a workflow must be completed end-to-end. There was no fixed, standardised pre-deployment benchmark built around a stable set of geospatial tools.",
+            "zh": "一般的 GIS 基準會獎勵部分成功，因此高估了代理人實際部署的準備程度——真實部署要求工作流程從頭到尾完整完成。此前缺乏一套圍繞固定地理空間工具集建立的標準化部署前基準。"
+          },
+          "method": {
+            "en": "The authors built an MCP server fixing 16 geospatial tools and a benchmark of 103 tasks, and evaluated models under both capability scoring and a strict end-to-end completion scoring.",
+            "zh": "作者建立了一個固定 16 個地理空間工具的 MCP 伺服器，以及包含 103 項任務的基準，並以能力評分與嚴格的全程完成評分兩種方式評估模型。"
+          },
+          "result": {
+            "en": "Claude Sonnet 4 scored highest on capability at 61.7%. Under strict end-to-end completion scoring, the best model scored 24\u201336 percentage points below the general GIS benchmarks — a large deployment-readiness gap.",
+            "zh": "Claude Sonnet 4 的能力得分最高，為 61.7%。在嚴格的全程完成評分下，最佳模型的得分比一般 GIS 基準低 24–36 個百分點，顯示部署準備度仍有很大缺口。"
+          },
+          "why": {
+            "en": "For anyone building a governed agent, this is a warning and a tool at once: do not trust general-benchmark scores as deployment evidence, and use a fixed-tool, strict-completion benchmark like this one as a gate before an agent touches real surveillance data.",
+            "zh": "對建置治理型代理人的人來說，這既是警告也是工具：不要把一般基準的分數當作部署證據，而應使用這種固定工具、嚴格全程完成的基準作為代理人接觸真實監測資料前的把關。"
+          }
+        },
+        {
+          "title": {
+            "en": "GeoAI Agency Primitives: nine capability primitives for GIS agents",
+            "zh": "GeoAI 代理人能力原語：九項 GIS 代理人能力原語"
+          },
+          "authors": { "en": "Zaytar et al., Microsoft AI for Good Lab. arXiv:2604.01869", "zh": "Zaytar 等，微軟 AI for Good 實驗室。arXiv:2604.01869" },
+          "link": "https://arxiv.org/html/2604.01869",
+          "rq": {
+            "en": "What are the minimal, testable building blocks of agency that a GIS agent needs — so that different agents can be implemented, tested, and compared on the same terms?",
+            "zh": "GIS 代理人所需的最小、可測試的能力組成單元是什麼——讓不同的代理人能在相同標準下被實作、測試與比較？"
+          },
+          "gap": {
+            "en": "GIS agents are usually built as monolithic, ad-hoc systems, so it is hard to say which capability is missing when one fails, or to compare two agents fairly. There was no shared vocabulary of agency primitives for GIS.",
+            "zh": "GIS 代理人通常是整體式、臨時拼湊的系統，失敗時很難說清缺少的是哪一項能力，也難以公平比較兩個代理人；過去缺乏一套共享的 GIS 代理人能力原語詞彙。"
+          },
+          "method": {
+            "en": "The authors propose nine agency primitives — including navigation, perception, geo-referenced memory, and dual modelling — and implement them in GeoFaham, a system evaluated on 40 disaster GIS tasks against Codex and Claude Code.",
+            "zh": "作者提出九項能力原語——包括導覽、感知、地理參照記憶、雙重建模等——並在 GeoFaham 系統中實作，於 40 項災害 GIS 任務上與 Codex 及 Claude Code 進行比較。"
+          },
+          "result": {
+            "en": "GeoFaham scored 0.940 on the 40 disaster GIS tasks, ahead of Codex at 0.879 and Claude Code at 0.837, while using about 7.5 times fewer tokens.",
+            "zh": "GeoFaham 在 40 項災害 GIS 任務上得分 0.940，勝過 Codex 的 0.879 與 Claude Code 的 0.837，且 token 用量約少 7.5 倍。"
+          },
+          "why": {
+            "en": "Primitives turn agent design into something auditable: a governed workflow can require, test, and log each primitive separately — navigation, memory, budgeting — instead of trusting a black-box agent. The token saving also matters for running agents at surveillance scale.",
+            "zh": "原語讓代理人設計變得可審計：治理型工作流程可以分別要求、測試並記錄每一項原語——導覽、記憶、預算等——而不必信任一個黑箱代理人。Token 節省對大規模監測運行也很重要。"
+          }
+        },
+        {
+          "title": {
+            "en": "Spatial Representation Learning Beyond Pixels: unifying raster perception and vector semantics",
+            "zh": "超越像素的空間表徵學習：統一光柵感知與向量語義"
+          },
+          "authors": { "en": "Knoblauch, Mai, Klemmer, Gao, Li et al. arXiv:2606.02374 (perspective paper)", "zh": "Knoblauch、Mai、Klemmer、Gao、Li 等。arXiv:2606.02374（觀點論文）" },
+          "link": "https://arxiv.org/abs/2606.02374",
+          "rq": {
+            "en": "What must the next generation of geospatial foundation models (GeoFMs) represent in order to understand places, not just pixels?",
+            "zh": "下一代地理空間基礎模型（GeoFM）必須表徵什麼，才能理解「地方」而不只是像素？"
+          },
+          "gap": {
+            "en": "Current GeoFMs are built mainly on raster imagery: they learn what places look like, but not what places mean. Vector data — roads, buildings, points of interest, boundaries — carry the semantics of place, yet they are largely left out of foundation-model representations.",
+            "zh": "現有的 GeoFM 主要建立在光柵影像上：它們學到的是地方「看起來像什麼」，而非地方「意味著什麼」。向量資料——道路、建築、興趣點、邊界——承載著地方的語義，卻大多未被納入基礎模型的表徵中。"
+          },
+          "method": {
+            "en": "This is a perspective paper supported by a systematic review of 1,122 papers on GeoAI and GeoFMs. It argues for unifying raster perception and vector semantics in a single embedding space.",
+            "zh": "這是一篇觀點論文，以 1,122 篇 GeoAI 與 GeoFM 文獻的系統性回顧為佐證，主張將光柵感知與向量語義統一於同一個嵌入空間。"
+          },
+          "result": {
+            "en": "There is no single experimental number: the paper\u2019s contribution is the argument and the evidence base — a systematic review of 1,122 papers showing that the field\u2019s raster-first representations leave vector semantics behind.",
+            "zh": "此文沒有單一的實驗數字，其貢獻在於論點與證據基礎——1,122 篇文獻的系統性回顧顯示，該領域以光柵為主的表徵方式遺漏了向量語義。"
+          },
+          "why": {
+            "en": "For dengue surveillance and spatial fairness work, \u201cplace\u201d is defined by vector entities — neighbourhoods, roads, administrative units — not by pixels. Any agent or model that cannot represent those entities will reproduce the same blind spots, including the aggregation choices at the heart of MAUP.",
+            "zh": "對登革熱監測與空間公平性工作而言，「地方」是由向量實體——鄰里、道路、行政區——定義的，而非像素。任何無法表徵這些實體的代理人或模型都會重現同樣的盲點，包括 MAUP 核心的聚合選擇問題。"
+          }
+        },
+        {
+          "title": {
+            "en": "UrbanAtlas: an agentic vision-language model for dynamic urban perception",
+            "zh": "UrbanAtlas：動態城市感知的代理型視覺語言模型"
+          },
+          "authors": { "en": "Liu et al. arXiv:2612.07530 (posted 4 December 2026)", "zh": "Liu 等。arXiv:2612.07530（2026 年 12 月 4 日發布）" },
+          "link": "https://arxiv.org/abs/2612.07530v1",
+          "rq": {
+            "en": "Can a vision-language model perceive a city dynamically — across satellite imagery, street views, and viewpoints — well enough to support agentic urban tasks?",
+            "zh": "視覺語言模型能否動態感知城市——橫跨衛星影像、街景與不同視角——足以支援代理型都市任務？"
+          },
+          "gap": {
+            "en": "Existing vision-language models handle static images reasonably well but struggle with the dynamic, multi-view nature of urban perception, where the same place must be understood from orbit, from the street, and across viewpoints.",
+            "zh": "既有的視覺語言模型處理靜態影像尚可，但在城市感知的動態、多視角特性上表現不佳——同一個地方必須同時從軌道、街道與不同視角來理解。"
+          },
+          "method": {
+            "en": "UrbanAtlas is an 8-billion-parameter agentic vision-language model trained with a Dynamic Process-Aware reward, and evaluated across 12 settings spanning satellite, street-view, and cross-view tasks.",
+            "zh": "UrbanAtlas 是一個 80 億參數的代理型視覺語言模型，以動態過程感知獎勵進行訓練，並在涵蓋衛星、街景與跨視角任務的 12 項評估中進行測試。"
+          },
+          "result": {
+            "en": "Accuracy reached 0.608 across the 12 settings — 35.9% higher than the Qwen3-VL-8B base model — and the model transferred zero-shot to cities it had never seen.",
+            "zh": "12 項評估的準確率達 0.608，比 Qwen3-VL-8B 基底模型高 35.9%，且能零樣本轉移到未見過的城市。"
+          },
+          "why": {
+            "en": "Urban perception is the sensing layer of urban data science: if an agent can read a city from satellite and street views and generalise to new cities, it can support mobility, exposure, and vulnerability mapping in places without local training data — including the cities where dengue surveillance is needed most.",
+            "zh": "都市感知是都市數據科學的感測層：如果代理人能從衛星與街景讀取城市並泛化到新城市，就能支援缺乏本地訓練資料地區的移動性、暴露與脆弱性製圖——包括最需要登革熱監測的城市。"
+          }
+        },
+        {
+          "title": {
+            "en": "Do Satellites See Commuters? Satellite foundation models for commuting origin-destination matrices",
+            "zh": "衛星看得見通勤者嗎？以衛星基礎模型生成通勤起訖矩陣"
+          },
+          "authors": { "en": "Iqbal, Wongso, Salim. arXiv:2609.00661 (SIGSPATIAL \u201926)", "zh": "Iqbal、Wongso、Salim。arXiv:2609.00661（SIGSPATIAL \u201926）" },
+          "link": "https://arxiv.org/html/2609.00661",
+          "rq": {
+            "en": "Can satellite imagery — via satellite foundation models — generate commuting origin\u2013destination (OD) matrices, and if so, which encoder works, where, and how far does it transfer?",
+            "zh": "衛星影像——透過衛星基礎模型——能否生成通勤起訖（OD）矩陣？如果可以，哪一種編碼器有效、在哪裡有效，又能轉移多遠？"
+          },
+          "gap": {
+            "en": "Commuting flows are usually estimated from surveys, mobile-phone data, or census records, all of which are sparse, costly, or unavailable in many places. No study had systematically compared satellite foundation models for generating OD matrices, so it was unknown whether satellites could see commuters at all.",
+            "zh": "通勤流量通常以調查、手機資料或人口普查估算，這些來源稀疏、昂貴，或在許多地方根本不存在。此前沒有研究系統性地比較衛星基礎模型生成 OD 矩陣的能力，因此無從得知衛星是否真的看得見通勤者。"
+          },
+          "method": {
+            "en": "The authors built one WeDAN graph-diffusion pipeline fed by four satellite encoders — RemoteCLIP, DINOv3, SatCLIP, and AlphaEarth — and tested it on 1,925 US counties, 325 UK districts, and 14 global cities.",
+            "zh": "作者建立了一個 WeDAN 圖擴散流程，由四種衛星編碼器——RemoteCLIP、DINOv3、SatCLIP、AlphaEarth——提供輸入，並在 1,925 個美國郡、325 個英國行政區與 14 座全球城市上進行測試。"
+          },
+          "result": {
+            "en": "RemoteCLIP was strongest in-distribution, with a common part of commuters (CPC) score of 0.602. AlphaEarth transferred best across countries, improving zero-shot performance on the UK by 33%. But no global city was usable: the best global CPC was only 0.122.",
+            "zh": "RemoteCLIP 在域內表現最強，通勤者共同部分（CPC）得分為 0.602。AlphaEarth 跨國轉移最佳，在英國的零樣本表現提升 33%。但全球城市沒有一座可用：最佳的全球 CPC 僅 0.122。"
+          },
+          "why": {
+            "en": "Mobility is the missing link in spatial epidemiology: dengue spreads along commuting flows, and this study shows both the promise and the limit of inferring those flows from satellites. For a governed surveillance agent, the 0.122 global figure is a guardrail — do not trust satellite-inferred commuting matrices outside the regions where they were validated.",
+            "zh": "移動性是空間流行病學中缺失的一環：登革熱沿著通勤流傳播，而這項研究同時顯示了從衛星推斷通勤流的潛力與極限。對治理型監測代理人而言，0.122 的全球數字是一道護欄——在未經驗證的地區，不要信任衛星推斷的通勤矩陣。"
+          }
+        },
+        {
+          "title": {
+            "en": "GeoAnalystBench: a benchmark for LLM spatial-analysis workflows and code generation",
+            "zh": "GeoAnalystBench：評估 LLM 空間分析工作流程與程式碼生成的基準"
+          },
+          "authors": { "en": "Zhang & Gao et al. arXiv:2509.05881", "zh": "Zhang、Gao 等。arXiv:2509.05881" },
+          "link": "https://arxiv.org/html/2509.05881v1/",
+          "rq": {
+            "en": "How good are LLMs at doing real spatial analysis — writing the code, running the workflow, and getting a geographically correct answer?",
+            "zh": "LLM 做真實空間分析的能力如何——撰寫程式碼、執行工作流程，並得到地理上正確的答案？"
+          },
+          "gap": {
+            "en": "Existing benchmarks test general coding or question answering, not the full spatial-analysis workflow: choosing the right operation, handling geometry and coordinate systems, and producing a result that is spatially meaningful. Without a task set built by experts from real geospatial work, claims about \u201cLLMs for GIS\u201d could not be tested.",
+            "zh": "既有的基準測試的是一般程式設計或問答，而非完整的空間分析流程：選擇正確的操作、處理幾何與座標系統、產出空間上有意義的結果。沒有由專家根據真實地理空間工作建立的任務集，「LLM 用於 GIS」的說法就無法被檢驗。"
+          },
+          "method": {
+            "en": "The authors assembled 50 expert-validated, realistic geospatial tasks in Python and evaluated models on four measures: validity, structural alignment, semantic similarity, and CodeBLEU.",
+            "zh": "作者彙整了 50 項經專家驗證的真實地理空間 Python 任務，並以四項指標評估模型：有效性、結構一致性、語義相似度與 CodeBLEU。"
+          },
+          "result": {
+            "en": "ChatGPT-4o-mini reached 95% validity, while small open-source models reached only 48.5%. The hardest task types were spatial relationship detection and optimal site selection.",
+            "zh": "ChatGPT-4o-mini 的有效性達 95%，小型開源模型僅 48.5%。最難的任務類型是空間關係偵測與最適區位選址。"
+          },
+          "why": {
+            "en": "This benchmark tells a governed-agent builder exactly where to put human checks: validity is high for frontier models but far lower for small open models, and spatial relationships and site selection are the failure points. Those are precisely the operations a dengue-surveillance workflow depends on — which areas are adjacent to breeding sites, and where to place interventions.",
+            "zh": "這項基準明確指出治理型代理人建置者應在何處設置人工檢查：前沿模型的有效性高，但小型開源模型低得多，而空間關係與區位選址正是失敗點。這些操作恰恰是登革熱監測工作流程所依賴的——哪些區域鄰近孳生源、應在何處部署防治措施。"
+          }
+        },
+        {
+          "title": {
+            "en": "Dengue: biological invasion models and spatial econometrics",
+            "zh": "登革熱：生物入侵模型與空間計量"
+          },
+          "authors": { "en": "Li et al., IET Systems Biology, 2026", "zh": "Li 等。IET Systems Biology，2026 年" },
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766680/",
+          "rq": {
+            "en": "Where are Aedes aegypti and Aedes albopictus likely to establish in China, and how do local transmission and spatial spillover differ between the two vectors?",
+            "zh": "埃及伊蚊與白線斑蚊可能在中國哪些地方建立族群？兩種病媒的本地傳播與空間溢出效應有何不同？"
+          },
+          "gap": {
+            "en": "Habitat-suitability maps show where a vector could live, but they do not separate direct local effects from spillover effects across neighbouring areas — and the two main dengue vectors were rarely compared on that distinction. Control policy therefore lacked a basis for deciding where to act locally versus where to coordinate across regions.",
+            "zh": "棲地適宜性地圖顯示病媒可能棲息之處，卻無法區分本地直接效應與鄰近地區的空間溢出效應，而且兩種主要登革熱病媒很少在這個區別上被比較。因此防治政策缺乏依據來決定何處應本地行動、何處應跨區協調。"
+          },
+          "method": {
+            "en": "The authors predicted habitat suitability for both species with MaxEnt, then used a spatial Durbin model with dual weight matrices — geographic distance and transport networks — to decompose direct and spillover effects, under SSP scenarios.",
+            "zh": "作者以 MaxEnt 預測兩種蚊子的棲地適宜性，再以空間 Durbin 模型，搭配地理距離與交通網絡兩種權重矩陣，拆解直接效應與溢出效應，並納入 SSP 情境。"
+          },
+          "result": {
+            "en": "Aedes aegypti showed a stronger direct, local effect, while Aedes albopictus showed a stronger spatial spillover effect. Exact coefficient values are not stated in the source, so no numerical effect sizes are reported here.",
+            "zh": "埃及伊蚊的直接、本地效應較強，白線斑蚊的空間溢出效應較強。來源未提供確切的係數值，因此此處不列出具體效應量。"
+          },
+          "why": {
+            "en": "This is directly actionable for dengue surveillance: aegypti-dominated areas call for intensive local control, while albopictus-dominated areas require cross-boundary coordination, because risk spills over from neighbours. For a governed agent workflow, it also shows how to combine a suitability model with a spatial econometric model instead of stopping at a map — the map says where, the Durbin model says how risk moves.",
+            "zh": "這對登革熱監測可直接應用：埃及伊蚊為主的地區需要強化的本地防治，白線斑蚊為主的地區則需要跨區協調，因為風險會從鄰近地區溢出。對治理型代理人工作流程而言，這也示範了如何把適宜性模型與空間計量模型結合，而非止於一張地圖——地圖說明「在哪裡」，Durbin 模型說明「風險如何移動」。"
+          }
+        },
+        {
+          "title": {
+            "en": "Sampling Solutions to the MAUP",
+            "zh": "以抽樣方法解決可修正面積單元問題（MAUP）"
+          },
+          "authors": { "en": "Brown & Kenny, 2 July 2026", "zh": "Brown、Kenny，2026 年 7 月 2 日" },
+          "link": "https://jacobrbrown.com/files/maup_fix.pdf",
+          "rq": {
+            "en": "How sensitive are estimates to the way data are aggregated into areas — and can we quantify that sensitivity by sampling alternative aggregations instead of relying on a single, arbitrary one?",
+            "zh": "估計值對資料聚合為面域的方式有多敏感？我們能否透過抽樣替代聚合方式來量化這種敏感度，而非依賴單一、任意的聚合方式？"
+          },
+          "gap": {
+            "en": "The modifiable areal unit problem (MAUP) is well known but usually handled by assertion or by trying a handful of alternative aggregations. There was no principled, general way to sample many alternative aggregations from a target distribution while respecting researcher constraints, and so no routine sensitivity check for published estimates.",
+            "zh": "可修正面積單元問題（MAUP）眾所周知，但通常只以主張或嘗試少數幾種替代聚合方式來處理。過去缺乏一種有原則的通用方法，能在符合研究者設定的限制下，從目標分布中抽樣多種替代聚合方式，因此也沒有常規的估計值敏感度檢查。"
+          },
+          "method": {
+            "en": "The authors borrow graph-partition algorithms from redistricting to sample alternative aggregations from a target distribution, subject to researcher-specified constraints, and then measure how estimates move across the sampled aggregations.",
+            "zh": "作者借用選區重劃的圖分割演算法，在符合研究者設定的限制下，從目標分布中抽樣替代聚合方式，再衡量估計值在這些抽樣聚合方式之間的變動。"
+          },
+          "result": {
+            "en": "Estimates of segregation, racially polarised voting, racial context, and exclusionary attitudes shifted by 11\u201344% depending on the aggregation used.",
+            "zh": "隔離、種族兩極化投票、種族脈絡與排他態度等估計值，會因聚合方式不同而偏移 11–44%。"
+          },
+          "why": {
+            "en": "This gives spatial fairness work a directly usable sensitivity tool: any segregation or exposure estimate can now be reported with a MAUP sensitivity range instead of a single number. For a dengue-surveillance agent, it is a governance requirement — an agent that aggregates case data into districts must show how much its conclusions would change under a different, equally defensible aggregation.",
+            "zh": "這為空間公平性工作提供了一個可直接使用的敏感度工具：任何隔離或暴露估計值現在都可以附上 MAUP 敏感度範圍，而非單一數字。對登革熱監測代理人而言，這是一項治理要求——將病例資料聚合為行政區的代理人，必須說明在另一種同樣合理的聚合方式下，結論會改變多少。"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "title": {
+            "en": "Multi-scale deep-learning dengue suitability mapping",
+            "zh": "多尺度深度學習登革熱適宜性地圖"
+          },
+          "link": "https://www.medrxiv.org/content/medrxiv/early/2026/08/11/2026.08.10.26359943.full.pdf",
+          "summary": {
+            "en": "A medRxiv preprint (August 2026) replaces single-point covariates with neighbourhood environmental context for dengue suitability mapping, reaching a Boyce index of 0.971 and an AUC of 0.976, and identifying 6\u201318% more suitable area than point-based baselines, covering tens of millions of people across South Asia, Southeast Asia, and South America.",
+            "zh": "一篇 medRxiv 預印本（2026 年 8 月）以鄰域環境脈絡取代單點共變量來繪製登革熱適宜性地圖，Boyce 指數達 0.971、AUC 達 0.976，比點式基線多辨識出 6–18% 的適宜區，涵蓋南亞、東南亞與南美數千萬人口。"
+          }
+        },
+        {
+          "title": {
+            "en": "NARA: self-supervised representations of vector geographic entities",
+            "zh": "NARA：向量地理實體的自監督表徵學習"
+          },
+          "link": "https://arxiv.org/search/cs?searchtype=author&query=Chiang,+Y",
+          "summary": {
+            "en": "NARA (Kim, Mai, Chiang et al., October 2026) learns self-supervised representations of vector geographic entities, filling the gap left by GeoFMs that have long ignored roads, buildings, and points of interest.",
+            "zh": "NARA（Kim、Mai、Chiang 等，2026 年 10 月）學習向量地理實體的自監督表徵，補上了 GeoFM 長期忽略道路、建築與興趣點的缺口。"
+          }
+        },
+        {
+          "title": {
+            "en": "Singapore dengue hotspot diffusion",
+            "zh": "新加坡登革熱熱點擴散模式"
+          },
+          "link": "https://arxiv.org/pdf/2601.12856",
+          "summary": {
+            "en": "Huang et al. (WWW \u201926) mine open case data to uncover hidden transmission links between cities, finding that they closely match commuting flows, and that four weeks of hotspot history alone can reach an F-score of 0.79.",
+            "zh": "Huang 等（WWW ’26）以開放病例資料挖掘城市間隱藏的傳播連結，發現其與通勤流高度吻合，僅用 4 週熱點歷史即可達到 F-score 0.79。"
+          }
+        },
+        {
+          "title": {
+            "en": "MAUP and racial segregation estimates (Nature Cities, 2026)",
+            "zh": "MAUP 與種族隔離估計（Nature Cities，2026）"
+          },
+          "link": "https://scienmag.com/city-racial-segregation-stats-resist-aggregation-bias/",
+          "summary": {
+            "en": "Using redistricting algorithms to simulate millions of alternative census-tract boundaries, a Nature Cities study found that US city segregation estimates are on average robust to MAUP, but fluctuate more in smaller cities.",
+            "zh": "一項 Nature Cities 研究以重劃區演算法模擬數百萬種人口普查區邊界，發現美國城市的種族隔離估計平均而言對 MAUP 穩健，但小城市的波動較大。"
+          }
+        },
+        {
+          "title": {
+            "en": "Geoinformatics 2027, Lanzhou, 9\u201311 July 2027",
+            "zh": "Geoinformatics 2027，蘭州，2027 年 7 月 9–11 日"
+          },
+          "link": "https://www.cpgis.org/News/ShowContent.aspx?ID=6107",
+          "summary": {
+            "en": "Theme: \u201cTrustworthy GeoAI for Resilient Urban Futures.\u201d Abstracts are due 15 March 2027 — outside the 30-day window, noted here for planning.",
+            "zh": "主題：「Trustworthy GeoAI for Resilient Urban Futures」。摘要截止 2027 年 3 月 15 日——在 30 天範圍之外，此處先行記錄以利規劃。"
+          }
+        },
+        {
+          "title": {
+            "en": "Transactions in GIS special issue on autonomous GIS",
+            "zh": "Transactions in GIS 自主 GIS 特刊"
+          },
+          "link": "https://onlinelibrary.wiley.com/page/journal/14679671/call-for-papers/si-2026-001266",
+          "summary": {
+            "en": "The special issue \u201cPerspectives and Advances in Autonomous GIS\u201d accepts submissions until 31 October 2027.",
+            "zh": "特刊「Perspectives and Advances in Autonomous GIS」投稿截止 2027 年 10 月 31 日。"
+          }
+        },
+        {
+          "title": {
+            "en": "Chiang lab at SIGSPATIAL 2026",
+            "zh": "Chiang 實驗室在 SIGSPATIAL 2026"
+          },
+          "link": "https://sigspatial2026.sigspatial.org/research-accepted/",
+          "summary": {
+            "en": "The USC Spatial Computing Lab had two papers accepted at SIGSPATIAL 2026: GELATTO, on multimodal region representation, and a paper on polygon extraction from historical maps.",
+            "zh": "USC Spatial Computing 實驗室在 SIGSPATIAL 2026 錄取兩篇論文：GELATTO（多模態區域表徵）與歷史地圖多邊形萃取論文。"
+          }
+        }
+      ],
+      "sources": [
+        { "label": { "en": "ICC 2027 call for papers", "zh": "ICC 2027 徵稿" }, "link": "https://icc2027.org/call-for-papers/" },
+        { "label": { "en": "AGILE 2027 call for papers", "zh": "AGILE 2027 徵稿" }, "link": "https://agile-gi.eu/conference-2027/call-for-papers-2027" },
+        { "label": { "en": "CEUS special issue, GeoAI and spatial data science for fire research", "zh": "CEUS 特刊：GeoAI 與空間數據科學於火災研究" }, "link": "https://www.sciencedirect.com/special-issue/333461/geoai-and-spatial-data-science-for-fire-research" },
+        { "label": { "en": "UW-Madison SCDM Lab, join the lab", "zh": "威斯康辛大學麥迪遜分校 SCDM 實驗室：招募頁面" }, "link": "https://scdm.geography.wisc.edu/join-the-lab/" },
+        { "label": { "en": "University of Utah SensLand Lab PhD opening", "zh": "猶他大學 SensLand 實驗室：博士職缺" }, "link": "https://www.linkedin.com/posts/yusuf-yakubu-yusuf-057675122_fullyfundedphd-phdposition-universityofutah-activity-7523957744476033024-QfCr" },
+        { "label": { "en": "University of Florida, Chang Zhao Lab", "zh": "佛羅里達大學 Chang Zhao 實驗室" }, "link": "https://changzhao-geods.github.io/Ecosystem-Services-GeoAI-Lab/" },
+        { "label": "Spatial-Agent", "link": "https://arxiv.org/html/2601.16965v1" },
+        { "label": { "en": "Multi-agent LLM autonomous GIS", "zh": "多智能體 LLM 自主 GIS 框架" }, "link": "https://doi.org/10.1080/17538947.2026.2633849" },
+        { "label": "GeoNatureAgent", "link": "https://arxiv.org/html/2610.09112v1" },
+        { "label": { "en": "GeoAI Agency Primitives", "zh": "GeoAI 代理人能力原語" }, "link": "https://arxiv.org/html/2604.01869" },
+        { "label": { "en": "Spatial Representation Learning Beyond Pixels", "zh": "超越像素的空間表徵學習" }, "link": "https://arxiv.org/abs/2606.02374" },
+        { "label": "UrbanAtlas", "link": "https://arxiv.org/abs/2612.07530v1" },
+        { "label": { "en": "Do Satellites See Commuters?", "zh": "衛星看得見通勤者嗎？" }, "link": "https://arxiv.org/html/2609.00661" },
+        { "label": "GeoAnalystBench", "link": "https://arxiv.org/html/2509.05881v1/" },
+        { "label": { "en": "Dengue: biological invasion models and spatial econometrics", "zh": "登革熱：生物入侵模型與空間計量" }, "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766680/" },
+        { "label": { "en": "Sampling Solutions to the MAUP", "zh": "以抽樣方法解決可修正面積單元問題（MAUP）" }, "link": "https://jacobrbrown.com/files/maup_fix.pdf" },
+        { "label": { "en": "Multi-scale deep-learning dengue suitability mapping", "zh": "多尺度深度學習登革熱適宜性地圖" }, "link": "https://www.medrxiv.org/content/medrxiv/early/2026/08/11/2026.08.10.26359943.full.pdf" },
+        { "label": { "en": "NARA (author search)", "zh": "NARA（作者搜尋）" }, "link": "https://arxiv.org/search/cs?searchtype=author&query=Chiang,+Y" },
+        { "label": { "en": "Singapore dengue hotspot diffusion", "zh": "新加坡登革熱熱點擴散模式" }, "link": "https://arxiv.org/pdf/2601.12856" },
+        { "label": { "en": "Nature Cities MAUP / segregation study", "zh": "Nature Cities：MAUP 與種族隔離研究" }, "link": "https://scienmag.com/city-racial-segregation-stats-resist-aggregation-bias/" },
+        { "label": { "en": "Geoinformatics 2027", "zh": "Geoinformatics 2027 研討會" }, "link": "https://www.cpgis.org/News/ShowContent.aspx?ID=6107" },
+        { "label": { "en": "Transactions in GIS special issue on autonomous GIS", "zh": "Transactions in GIS 自主 GIS 特刊" }, "link": "https://onlinelibrary.wiley.com/page/journal/14679671/call-for-papers/si-2026-001266" },
+        { "label": { "en": "SIGSPATIAL 2026 accepted research papers", "zh": "SIGSPATIAL 2026 研究論文錄取名單" }, "link": "https://sigspatial2026.sigspatial.org/research-accepted/" }
+      ]
+    },
+    {
+      "kind": "phd-watch",
+      "date": "2026-12-10",
+      "title": {
+        "en": "PhD Advisor & Scholarship Watch — 10 December 2026 — Baseline",
+        "zh": "博士顧問與獎學金追蹤 — 2026 年 12 月 10 日 — 基線報告"
+      },
+      "summary": {
+        "en": "First run of the weekly watch. Target: a fully funded US PhD starting Fall 2028 in GeoAI, spatial data science, or urban data science. All claims come from public sources, linked below. No one was emailed.",
+        "zh": "每週追蹤的第一次執行。目標：2028 年秋季入學、美國全額資助博士，主修 GeoAI、空間數據科學或都市數據科學。所有內容均來自公開來源，連結列於文末。沒有寄信給任何人。"
+      },
+      "headlines": [
+        {
+          "text": {
+            "en": "Wenfei Xu is no longer at Cornell. She moved to UC Santa Barbara (Department of Geography) in July 2025 as Assistant Professor in GIScience and Urban Data Science, where she directs the Urban Data Research Lab. The advisor list should read UCSB, not Cornell. UCSB Geography PhD deadline: 1 December.",
+            "zh": "Wenfei Xu 已經不在 Cornell。她於 2025 年 7 月轉至加州大學聖塔芭芭拉分校（UCSB）地理系，擔任 GIScience 與都市數據科學助理教授，並主持 Urban Data Research Lab。顧問清單應改為 UCSB，而非 Cornell。UCSB 地理博士申請截止日為 12 月 1 日。"
+          },
+          "link": "https://www.urbandataresearchlab.org/"
+        },
+        {
+          "text": {
+            "en": "The MOE Government Scholarship \u201ctop-100 only\u201d rule needs correction. The general exam has NO blanket world-top-100 restriction. The top-100 rule applies only to (a) the 115th-year \u201cFive Trusted Industries\u201d pilot tracks, and (b) the MOE \u201cTop-100 University Cooperation Scholarship\u201d (22 partner schools only). Among the target schools, only UIUC, UC Berkeley, Cornell, and MIT are in the 22-school partner list.",
+            "zh": "\u516c\u8cbb\u7559\u8003「只補助前百大」的說法需要修正。一般\u516c\u8cbb\u7559\u8003並沒有全面性的世界前百大限制。前百大規則只適用於兩種情況：(a) 115 年「五大信賴產業」試辦學門，以及 (b) 教育部「與世界百大合作設置獎學金」（僅限 22 所合作學校）。在目標學校中，只有 UIUC、UC Berkeley、Cornell 和 MIT 在這 22 校名單內。"
+          },
+          "link": null
+        },
+        {
+          "text": {
+            "en": "116th-year MOE Government Scholarship (2027 exam, for Fall 2028 entry): major format change. It has fully switched to document review plus interview; the written exam is abolished. 83 fields (down from 92), 201 places. Fields and quotas were announced 1 October 2026; the brochure is expected in early 2027.",
+            "zh": "116 年公費留考（2027 年考試、2028 秋入學）有重大格式改變。全面改為書面審查加面試，取消筆試；學門 83 個（由 92 個縮減）、名額 201 名。學門與名額已於 2026 年 10 月 1 日公告，簡章預定 2027 年上旬公告。"
+          },
+          "link": "https://depart.moe.edu.tw/ed2500/News_Content.aspx?n=79D4CEEC271FCB57&s=C0C01E489E479018&Create=1"
+        },
+        {
+          "text": {
+            "en": "116th-year Top-100 Cooperation Scholarship registration CLOSED 2 December 2026 (9 November \u2013 2 December 2026). The next cycle (117th year) may be too late for Fall 2028 entry \u2014 verify against the brochure.",
+            "zh": "116 年百大合作獎學金報名已於 2026 年 12 月 2 日截止（2026 年 11 月 9 日至 12 月 2 日）。下一週期（117 年）的時程可能趕不上 2028 秋入學，須對照簡章確認。"
+          },
+          "link": "https://www.scholarship.moe.gov.tw/top100"
+        },
+        {
+          "text": {
+            "en": "MIT DUSP PhD deadline confirmed: 15 December, 11:59 PM ET; applications open 1 September. For Fall 2028 entry: 15 December 2027. IELTS minimum 7; GRE optional; fee-waiver request deadline 4 December.",
+            "zh": "MIT DUSP 博士截止日已確認：12 月 15 日美東時間 23:59，9 月 1 日開放申請。2028 秋入學為 2027 年 12 月 15 日。IELTS 最低 7 分，GRE 選交，費用減免申請截止日為 12 月 4 日。"
+          },
+          "link": "https://oge.mit.edu/programs/urban-studies-and-planning/"
+        },
+        {
+          "text": {
+            "en": "University of Maryland top-100: only via U.S. News. QS 2026: 207; THE 2026: 116; U.S. News 2025\u201326: 72. Maryland qualifies as top-100 only under U.S. News. Whether MOE accepts any one of the three rankings is unverified.",
+            "zh": "馬里蘭大學的前百大地位僅見於 U.S. News。QS 2026 第 207 名、THE 2026 第 116 名、U.S. News 2025–26 第 72 名，僅在 U.S. News 排名中屬於前百大。教育部是否接受三種排名中的任一種，尚未確認。"
+          },
+          "link": null
+        },
+        {
+          "text": {
+            "en": "Yijun Lin is now an assistant professor at SIU Carbondale (School of Computing), since Fall 2026; PhD from UMN 2026 (Chiang lab). No lab page or recruiting statement yet.",
+            "zh": "Yijun Lin 現為助理教授，任職於南伊利諾大學卡本代爾分校（SIU Carbondale）計算學院，自 2026 年秋季起；2026 年於明尼蘇達大學取得博士學位（Chiang 實驗室）。目前尚未見實驗室網頁或招生說明。"
+          },
+          "link": "https://provost.siu.edu/about/new-faculty/tenure-faculty-2026.php"
+        },
+        {
+          "text": {
+            "en": "Jina Kim: no faculty job announced. Still a UMN PhD candidate (December 2026); Best Paper at the SpatialConnect26 workshop (early December 2026).",
+            "zh": "Jina Kim：尚未公布教職。截至 2026 年 12 月仍為明尼蘇達大學博士候選人；2026 年 12 月初於 SpatialConnect26 工作坊獲得最佳論文獎。"
+          },
+          "link": "https://jina-kim.github.io/"
+        },
+        {
+          "text": {
+            "en": "No Fall 2028 recruiting notice has been published yet for ANY tracked advisor (expected \u2014 Fall 2028 calls normally appear in 2027). Standing or general recruiting statements exist for Mai (Fall 2027 call only), Kang, Li, Xie, and Xu.",
+            "zh": "目前還沒有任何一位追蹤顧問公布 2028 秋招募訊息（符合預期，2028 秋的招生公告通常在 2027 年才出現）。Mai（僅有 2027 秋公告）、Kang、Li、Xie 和 Xu 有常態性的招生說明。"
+          },
+          "link": null
+        },
+        {
+          "text": {
+            "en": "No 2027 faculty hires found yet from the Chiang, Mai, or Song Gao labs (expected \u2014 announcements come in spring\u2013summer 2027; re-check mid-2027).",
+            "zh": "尚未發現 2027 年出自 Chiang、Mai 或 Song Gao 實驗室的新聘助理教授（符合預期，公告通常在 2027 年春夏出現；2027 年中再查）。"
+          },
+          "link": null
+        }
+      ],
+      "advisors": [
+        {
+          "name": "Gengchen Mai",
+          "institution": { "en": "UT Austin", "zh": "德州大學奧斯汀分校" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "SEAI Lab", "zh": "SEAI 實驗室" },
+          "status": {
+            "en": "Only a Fall 2027 call (1\u20132 PhD students); no Fall 2028 notice yet.",
+            "zh": "目前僅有 2027 秋招生公告（1–2 名博士生）；尚未公布 2028 秋招募。"
+          },
+          "notes": {
+            "en": "Assistant Professor, Geography & Environment; also visiting faculty researcher at Google Research. 2026 work: PolyTopoBench accepted at NeurIPS 2026; Spatial-Agent, ACL 2026; GAIR, ISPRS Journal of Photogrammetry and Remote Sensing, vol. 237. Funding: $300,000 NSF MMS grant on geographic bias quantification and debiasing for GeoAI (NSF 2521631, co-PI Ninghao Liu, UGA).",
+            "zh": "地理與環境系助理教授，兼 Google Research 訪問研究員。2026 年代表作包括 Spatial-Agent 與 PolyTopoBench。獲 NSF 30 萬美元計畫，研究 GeoAI 的地理偏誤量化與去偏。"
+          },
+          "link": "https://sites.utexas.edu/seai/join-us/"
+        },
+        {
+          "name": "Yuhao Kang",
+          "institution": { "en": "UT Austin", "zh": "德州大學奧斯汀分校" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "GISense Lab", "zh": "GISense 實驗室" },
+          "status": {
+            "en": "Actively recruiting PhD students (general statement); no dated Fall 2028 call.",
+            "zh": "實驗室表示持續招募博士生；無 2028 秋具體公告。"
+          },
+          "notes": {
+            "en": "Assistant Professor, Geography & Environment; chairs the university-wide GeoAI Certificate. 2026 papers on generative AI in cartography, eye-tracking safety perception, and Annals of the AAG. Funding: Mozilla Foundation award (27 October 2026), \u201cReimagining Cities Using Responsible GeoAI\u201d \u2014 amount not stated.",
+            "zh": "地理與環境系助理教授，主持校級 GeoAI 學程。公開職缺頁面僅列大學部研究助理。2026 年獲 Mozilla 基金會獎助，研究負責任的 GeoAI 城市應用。"
+          },
+          "link": "https://sites.utexas.edu/gisense/openpositions/"
+        },
+        {
+          "name": "Yao-Yi Chiang",
+          "institution": { "en": "University of Minnesota, Twin Cities", "zh": "明尼蘇達大學雙城分校" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "Knowledge Computing Lab", "zh": "知識運算實驗室" },
+          "status": {
+            "en": "No lab-specific recruiting notice found.",
+            "zh": "實驗室未見招募公告。"
+          },
+          "notes": {
+            "en": "Computer Science & Engineering, UMN Twin Cities. Title discrepancy: personal site says \u201cProfessor\u201d, UMN directory lists \u201cAssociate Professor\u201d \u2014 promotion unverified. 2026 work: FRIEDA (ICLR 2026, senior author); Kim & Chiang, SIGSPATIAL 2026. Funding: no new 2026 grant found; recent major grants include $500K NSF (HNDS-I, 2024) and $3.2M DARPA CriticalMAAS (2024).",
+            "zh": "明尼蘇達大學雙城分校電腦科學與工程系。職稱有出入（個人網站稱教授、校內名錄列副教授），升等未確認。2026 年代表作 FRIEDA（ICLR 2026）。"
+          },
+          "link": null
+        },
+        {
+          "name": "Zhenlong Li",
+          "institution": { "en": "Penn State", "zh": "賓州州立大學" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "Geoinformation and Big Data Research Lab (GIBD)", "zh": "地理資訊與大數據實驗室（GIBD）" },
+          "status": {
+            "en": "Standing recruiting statement; no Fall 2028 notice.",
+            "zh": "常態招募；無 2028 秋公告。"
+          },
+          "notes": {
+            "en": "Associate Professor of Geography; Director, Geoinformation and Big Data Research Lab; AAG Fellow. 2026 papers on geospatial agentic services, GIS co-scientists, and heatwave mobility. Funding: a February 2026 deck states 37 grants and $2.3M direct funding. Lead organiser of the 2027 AAG GeoAI Symposium (New York City, 8\u201312 February 2027).",
+            "zh": "地理系副教授、地理資訊與大數據實驗室主任、AAG 會士。常態招募對 GIScience、GeoAI、空間運算、人類移動性有興趣的研究生；無 2028 秋公告。2026 年發表多篇 GeoAI 代理人相關論文，並主辦 2027 年 AAG GeoAI 研討會。"
+          },
+          "link": "https://www.geog.psu.edu/graduate/recruitment"
+        },
+        {
+          "name": "Shaowen Wang",
+          "institution": { "en": "UIUC", "zh": "伊利諾大學香檳分校" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "CyberGIS Center / NSF I-GUIDE", "zh": "CyberGIS 中心／NSF I-GUIDE" },
+          "status": {
+            "en": "No Fall 2028 notice; CyberGIS \u201calways looking for new members\u201d.",
+            "zh": "無 2028 秋公告；CyberGIS 表示「隨時歡迎新成員」。"
+          },
+          "notes": {
+            "en": "Robert W. Schaefer Professor; founding director of the CyberGIS Center; PI and Director of NSF I-GUIDE. UIUC Geography & GIScience Fall 2027 applications were due 15 December 2026; the Fall 2028 deadline is not yet published (the pattern suggests 15 December 2027 \u2014 unverified). 2026 papers in ACM TSAS and Annals of GIS. Funding: I-GUIDE, NSF $15M over 5 years (awarded 2021); renewal beyond 2021\u20132026 is NOT verified.",
+            "zh": "CyberGIS 中心創始主任、NSF I-GUIDE 計畫主持人。無 2028 秋公告。I-GUIDE 為 NSF 1500 萬美元五年計畫（2021 年獲獎），2026 年之後是否續約尚未確認。"
+          },
+          "link": "https://ggis.illinois.edu/academics/graduate-programs/apply"
+        },
+        {
+          "name": "Bo Zhao",
+          "institution": { "en": "University of Washington", "zh": "華盛頓大學" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "Humanistic GIS Lab (HGIS)", "zh": "人文 GIS 實驗室（HGIS）" },
+          "status": {
+            "en": "No Fall 2028 notice; lab site has only an undergraduate-volunteer call.",
+            "zh": "無 2028 秋公告，實驗室網站僅有大學部志工招募。"
+          },
+          "notes": {
+            "en": "Professor of Geography (2026 bios; older sources say Associate Professor \u2014 promotion date unverified); Director, Humanistic GIS Lab; Graduate Program Director. Department deadline: the weekday closest to 15 December each year. 2026 work: \u201cGeoAI collapse? Ethical implications of synthetic geospatial data use\u201d (IJGIS) and the \u201cLines That Bind\u201d gerrymandering project. No specific new 2026 grant verified.",
+            "zh": "地理系教授、人文 GIS 實驗室主任、研究所主任。無 2028 秋公告，系所截止日為每年最接近 12 月 15 日的工作日。2026 年代表作為合成地理空間資料的倫理意涵研究。"
+          },
+          "link": "https://geography.washington.edu/graduate-programs"
+        },
+        {
+          "name": "Song Gao",
+          "institution": { "en": "UW-Madison", "zh": "威斯康辛大學麥迪遜分校" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": { "en": "GeoDS Lab", "zh": "GeoDS 實驗室" },
+          "status": {
+            "en": "No Fall 2028 notice; GeoDS About page invites visiting scholars only.",
+            "zh": "無 2028 秋公告；GeoDS 頁面僅邀請訪問學者。"
+          },
+          "notes": {
+            "en": "Full Professor (tenured), Geography; Director, GeoDS Lab. Note: a \u201cPhD Opportunity \u2013 Fall 2027, fully funded\u201d notice found in search belongs to Qunying Huang\u2019s lab, NOT Gao\u2019s (Gao is co-PI on the related wildfire grant). 2026 work: Science 392, 879\u2013884; Nature Communications; GeoAnalystBench. Funding: new NSF CAIG grant on wildfire detection (Huang PI, Gao co-PI) \u2014 amount and start date not verified.",
+            "zh": "地理系正教授、GeoDS 實驗室主任。無 2028 秋公告。注意：網路上找到的 2027 秋全額資助博士職缺屬於 Huang 實驗室，不是 Gao 實驗室（Gao 為共同主持人）。2026 年在 Science 發表論文，並參與 NSF 野火偵測計畫。"
+          },
+          "link": "https://scdm.geography.wisc.edu/join-the-lab/"
+        },
+        {
+          "name": "Yiqun Xie",
+          "institution": { "en": "University of Maryland", "zh": "馬里蘭大學" },
+          "area": { "en": "GeoAI", "zh": "GeoAI" },
+          "lab": "CGIS",
+          "status": {
+            "en": "Standing invitation to send a resume; no Fall 2028 notice.",
+            "zh": "常態招募，歡迎寄履歷聯繫；無 2028 秋公告。"
+          },
+          "notes": {
+            "en": "Geospatial Information Science, Geographical Sciences / CGIS. Personal site says Assistant Professor; a 2026 GeoSim bio says Associate Professor \u2014 promotion unconfirmed. Very active in 2026: AAAI\u201926, two KDD\u201926, two IJCAI\u201926, NeurIPS 2026, Nature Communications, four SIGSPATIAL 2026 papers. Funding: NSF CAIG Award (PI, July 2025); NSF 2521631; NSF 2425844 ($506,675, PI); NSF/Amazon FAI award on spatial fairness. Top-100 only via U.S. News (QS 2026: 207; THE 2026: 116; U.S. News 2025\u201326: 72); whether MOE accepts any one of the three rankings is unverified.",
+            "zh": "地理科學系，CGIS。常態招募，歡迎寄履歷聯繫；無 2028 秋公告。2026 年發表極為活躍，涵蓋 AAAI、KDD、IJCAI、NeurIPS 與 Nature Communications，空間公平性研究與讀者的 MAUP／空間公平性興趣直接相關。學校僅在 U.S. News 排名中位列前百大。"
+          },
+          "link": "https://www.terpconnect.umd.edu/~xie/"
+        },
+        {
+          "name": "Jinhua Zhao",
+          "institution": { "en": "MIT DUSP", "zh": "麻省理工學院 DUSP" },
+          "area": { "en": "Urban science", "zh": "都市科學" },
+          "lab": { "en": "JTL Urban Mobility Lab / Transit Lab", "zh": "JTL 都市移動性實驗室／大眾運輸實驗室" },
+          "status": {
+            "en": "No Fall 2028 notice; openings page lists only self-funded visiting graduate student positions.",
+            "zh": "無 2028 秋公告，現僅招訪問研究生（自費）。"
+          },
+          "notes": {
+            "en": "Class of 1941 Professor of Cities and Transportation; Head of DUSP; Director, JTL Urban Mobility Lab and Transit Lab. 2026 papers on LLMs for travel behaviour prediction, commute time and remote work, and TNC vs taxi pricing in NYC. Funding: $2.1M Google.org Impact Challenge for the Public Transit Intelligence Hub (PTIQ), Zhao co-PI (announced 30 September 2026).",
+            "zh": "DUSP 系主任、JTL 都市移動性實驗室主任。無 2028 秋公告。2026 年研究包括以大型語言模型預測出行行為，並與 Google.org 合作開發公共運輸智慧平台（210 萬美元）。"
+          },
+          "link": "https://mobility.mit.edu/openings/"
+        },
+        {
+          "name": "Andres Sevtsuk",
+          "institution": { "en": "MIT DUSP", "zh": "麻省理工學院 DUSP" },
+          "area": { "en": "Urban science", "zh": "都市科學" },
+          "lab": { "en": "City Form Lab", "zh": "City Form 實驗室" },
+          "status": {
+            "en": "No notice on the City Form Lab site; admission via DUSP PhD.",
+            "zh": "無招募公告，入學經由 DUSP 博士班。"
+          },
+          "notes": {
+            "en": "Charles and Ann Spaulding Associate Professor (tenured) of Urban Science and Planning; Head, City Design and Development Group. On sabbatical in 2025/26 as Bye Fellow, Robinson College, Cambridge. 2026 work: foot-traffic distribution in New York City (Nature Cities, February 2026); MINGLE (AAAI 2026); \u201cWhen Smaller Blocks Are Better for Walking\u201d (JPER, 30 November 2026). Grants: no new 2026 grant found.",
+            "zh": "都市科學與規劃副教授（終身職）、City Form 實驗室主持人，2025/26 學年在劍橋休假。無招募公告。2026 年代表作為紐約市人流空間分布（Nature Cities）與行人模型研究。"
+          },
+          "link": null
+        },
+        {
+          "name": "Xiaojiang Li",
+          "institution": { "en": "University of Pennsylvania", "zh": "賓夕法尼亞大學" },
+          "area": { "en": "Urban science", "zh": "都市科學" },
+          "lab": { "en": "Urban Spatial Informatics Lab (USIL)", "zh": "都市空間資訊實驗室（USIL）" },
+          "status": {
+            "en": "No explicit notice; Penn CPLN PhD Fall 2027 deadline was 16 December 2026.",
+            "zh": "無明確招募公告；賓大城規博士 2027 秋截止日為 2026 年 12 月 16 日。"
+          },
+          "notes": {
+            "en": "Assistant Professor of Urban Spatial Analytics, City and Regional Planning, Weitzman; leads the Urban Spatial Informatics Lab. 2026: NSF CAREER Award (20 January 2026) for scalable AI for urban heat modelling and mitigation; papers in Nature Communications Earth & Environment and JAMA. Other funding: $1M Sloan Energy and Environment grant with ASU and Temple collaborators (announced 23 December 2025).",
+            "zh": "都市空間分析助理教授、都市空間資訊實驗室主持人。無明確招募公告。2026 年獲 NSF CAREER 獎助，研究可擴展的都市熱 AI 建模與緩解，另有 Sloan 基金會百萬美元計畫。"
+          },
+          "link": "https://www.urbanspatial.info/"
+        },
+        {
+          "name": "Marta Gonz\u00e1lez",
+          "institution": { "en": "UC Berkeley", "zh": "加州大學柏克萊分校" },
+          "area": { "en": "Urban science", "zh": "都市科學" },
+          "lab": { "en": "HuMNet Lab", "zh": "HuMNet 實驗室" },
+          "status": {
+            "en": "No notice on the HuMNet site; Berkeley DCP PhD admits by committee, 6\u20138 students/year.",
+            "zh": "無招募公告，柏克萊城規博士採委員會招生、每年 6–8 名。"
+          },
+          "notes": {
+            "en": "Professor of Civil and Environmental Engineering and of City and Regional Planning; Director, HuMNet Lab. Berkeley PhD in City and Regional Planning: Fall 2027 deadline 15 December 2026; a master\u2019s degree is required. 2026 work on hybrid work and urban mobility restructuring, statistical laws of human mobility, and public transport network robustness.",
+            "zh": "土木與環境工程及城市與區域規劃教授、HuMNet 實驗室主任。無招募公告，柏克萊城規博士採委員會招生、每年 6–8 名，須有碩士學位。2026 年研究聚焦混合工作下的都市移動性重組與人類移動性統計規律。"
+          },
+          "link": null
+        },
+        {
+          "name": "Wenfei Xu",
+          "institution": { "en": "UC Santa Barbara", "zh": "加州大學聖塔芭芭拉分校" },
+          "area": { "en": "Urban data science", "zh": "都市數據科學" },
+          "lab": { "en": "Urban Data Research Lab", "zh": "都市數據研究實驗室" },
+          "status": {
+            "en": "General invitation for students with a social-science background and strong coding skills; UCSB Geography PhD deadline 1 December.",
+            "zh": "歡迎具社會科學背景與程式能力的學生聯繫；UCSB 地理博士截止日為 12 月 1 日。"
+          },
+          "notes": {
+            "en": "Assistant Professor in GIScience and Urban Data Science, Department of Geography, UCSB; Director, Urban Data Research Lab. Moved from Cornell in July 2025. 2026 work: Nature paper (July 2026) on New Deal mortgage programmes benefiting white borrowers disproportionately; NERD dataset site live July 2026. Funding: $400,000 NSF grant (August 2024) on measuring integration in affordable housing with location data.",
+            "zh": "2025 年 7 月由 Cornell 轉至 UCSB 地理系的助理教授，主持 Urban Data Research Lab。2026 年在 Nature 發表新政房貸政策種族不平等研究，獲 NSF 40 萬美元獎助。"
+          },
+          "link": "https://www.urbandataresearchlab.org/"
+        },
+        {
+          "name": "Takahiro Yabe",
+          "institution": { "en": "NYU CUSP", "zh": "紐約大學 CUSP" },
+          "area": { "en": "Urban science", "zh": "都市科學" },
+          "lab": { "en": "Resilient Urban Networks Lab (RUN)", "zh": "韌性都市網絡實驗室（RUN）" },
+          "status": {
+            "en": "Only a stale Fall 2024 post; NYU Tandon Urban Systems PhD applications due 1 December each year (so 1 December 2027 expected for Fall 2028). Warning: admission does not guarantee funding.",
+            "zh": "僅見過期招生公告；都市系統博士每年 12 月 1 日截止（2028 秋入學預計為 2027 年 12 月 1 日）。注意：錄取不等於保證資助。"
+          },
+          "notes": {
+            "en": "Assistant Professor, TMI and CUSP, NYU Tandon (since January 2024); Director, Resilient Urban Networks Lab. 2026: Best Paper Award, ACM SIGSPATIAL 2026 (\u201cLDP-DiffTraj\u2026\u201d); second SIGSPATIAL 2026 paper on behaviourally grounding LLMs for human mobility prediction. Grants: no new 2026 grant found.",
+            "zh": "NYU Tandon 都市系統助理教授、RUN 實驗室主任，2024 年 1 月到任。僅見過期招生公告；都市系統博士每年 12 月 1 日截止。2026 年獲 SIGSPATIAL 最佳論文獎。"
+          },
+          "link": null
+        },
+        {
+          "name": "Yijun Lin",
+          "institution": { "en": "SIU Carbondale", "zh": "南伊利諾大學卡本代爾分校" },
+          "area": { "en": "GeoAI (new faculty)", "zh": "GeoAI（新任教職）" },
+          "lab": { "en": "School of Computing", "zh": "計算學院" },
+          "status": {
+            "en": "No personal/lab page or recruiting statement found; whether he takes Fall 2028 students or has funding is unverified.",
+            "zh": "尚未見招生說明；是否招收 2028 秋學生與經費狀況未確認。"
+          },
+          "notes": {
+            "en": "Assistant Professor, School of Computing, SIU Carbondale; PhD from UMN 2026 (Chiang lab). \u201cExcited to build an interdisciplinary research group.\u201d 2026 papers: FRIEDA (ICLR 2026), TiCLS (WACV 2026), SIGSPATIAL 2026 (first author). Grants: none found as PI. SIU is not top-100, so it is not MOE-eligible under any top-100 rule.",
+            "zh": "2026 年於 UMN 取得博士學位（Chiang 實驗室），2026 秋起任 SIU 計算學院助理教授。尚未見招生說明。SIU 非前百大，不符教育部前百大相關資格。"
+          },
+          "link": "https://provost.siu.edu/about/new-faculty/tenure-faculty-2026.php"
+        },
+        {
+          "name": "Shih-Lung Shaw",
+          "institution": { "en": "University of Tennessee, Knoxville", "zh": "田納西大學諾克斯維爾分校" },
+          "area": { "en": "GeoAI / time geography", "zh": "GeoAI／時間地理學" },
+          "lab": { "en": "Geography and Sustainability", "zh": "地理與永續發展系" },
+          "status": {
+            "en": "No lab page or recruiting statement found; fall-entry materials due 15 December for first-round GTA consideration.",
+            "zh": "無實驗室招募說明；首輪助教獎學金審查截止日為 12 月 15 日。"
+          },
+          "notes": {
+            "en": "Chancellor\u2019s Professor and Alvin and Sally Beaman Professor, Geography and Sustainability. Department: a master\u2019s degree is normally expected before PhD admission; GRE permanently removed. Funding via teaching and research assistantships with stipend plus tuition waiver, subject to availability. 2026 papers on the evolution of time geography and the role of human dynamics within GeoAI.",
+            "zh": "地理與永續發展校聘教授。無實驗室招募說明；博士班通常要求先有碩士學位、已永久取消 GRE，首輪助教獎學金審查截止日為 12 月 15 日。2026 年代表作為時間地理學演變與 GeoAI 中的人類動態研究。"
+          },
+          "link": "https://geography.utk.edu/graduate/apply/"
+        },
+        {
+          "name": "Jina Kim",
+          "institution": { "en": "University of Minnesota (PhD candidate, Chiang lab)", "zh": "明尼蘇達大學（博士候選人，Chiang 實驗室）" },
+          "area": { "en": "GeoAI (tracked for first faculty job)", "zh": "GeoAI（追蹤首份教職）" },
+          "lab": { "en": "Knowledge Computing Lab", "zh": "知識運算實驗室" },
+          "status": {
+            "en": "Still a PhD candidate as of December 2026; no faculty job announced.",
+            "zh": "截至 2026 年 12 月仍為博士候選人，未公布教職。"
+          },
+          "notes": {
+            "en": "Best Paper at the SpatialConnect26 Workshop (ACM SIGSPATIAL) for \u201cWhere Guidance Happens: Toward a Knowledge Graph of Situated Orientation and Mobility Instruction\u201d (about 5 December 2026); SIGSPATIAL 2026 paper with Chiang; ICLR 2026 co-authorship on FRIEDA; 2026 manuscript NARA under review. Name-collision warning: other \u201cJina Kim\u201d assistant professors (Mathematics, Trinity University; Korean Literature, University of Oregon) are different people.",
+            "zh": "截至 2026 年 12 月仍為博士候選人，未公布教職。2026 年 12 月於 SpatialConnect26 獲最佳論文獎，並參與 FRIEDA（ICLR 2026）與 NARA 等研究。注意：同名者另有其人，勿混淆。"
+          },
+          "link": "https://jina-kim.github.io/"
+        }
+      ],
+      "funding": [
+        {
+          "name": { "en": "MOE Government Scholarship for study abroad", "zh": "教育部公費留學考試" },
+          "status": {
+            "en": "116th-year brochure expected early 2027",
+            "zh": "116 年簡章預定 2027 年上旬公告"
+          },
+          "details": {
+            "en": "116th year (2027 exam, Fall 2028 entry): 201 places (general 151; low- and lower-middle-income students 10; students with disabilities 10; Indigenous students 20; New Southbound countries 10); 83 fields (down from 92), 25 involving AI. Format change: document review plus interview only; the written exam is abolished. Amounts (115th-year brochure; 116th year TBD): tuition \u2014 science/engineering 3 years up to USD 90,000; humanities 4 years up to USD 120,000; Five Trusted Industries 3 years up to USD 120,000; living allowance USD 12,000\u201328,000/year. Top-100 rule (verified): NO blanket top-100 restriction for the general exam; it applies only to the Five Trusted Industries tracks and the Top-100 Cooperation Scholarship.",
+            "zh": "116 年（2027 年考試、2028 秋入學）：名額 201 名（一般 151、勵學優秀 10、身心障礙 10、原住民 20、新南向 10），學門 83 個（由 92 個縮減），其中 25 個與 AI 相關。格式改為書審加面試，取消筆試。金額（115 年簡章；116 年待定）：學費——理工 3 年最高 9 萬美元、文史 4 年最高 12 萬美元、五大信賴產業 3 年最高 12 萬美元；生活費每年 1.2 萬至 2.8 萬美元。前百大規則（已確認）：一般考試並無全面性的前百大限制，僅適用於五大信賴產業學門與百大合作獎學金。"
+          },
+          "link": "https://depart.moe.edu.tw/ed2500/News_Content.aspx?n=79D4CEEC271FCB57&s=C0C01E489E479018&Create=1"
+        },
+        {
+          "name": { "en": "MOE x 22 Top Universities Cooperation Scholarship", "zh": "教育部與世界百大合作設置獎學金" },
+          "status": {
+            "en": "116th-year registration CLOSED 2 December 2026",
+            "zh": "116 年報名已於 2026 年 12 月 2 日截止"
+          },
+          "details": {
+            "en": "116th-year brochure published 21 October 2026; registration 9 November \u2013 2 December 2026. Supplementary documents to 23 December; results 13 January 2027; partner-school review February\u2013June 2027. 22 partner schools; target-school match: IN the list \u2014 MIT, Cornell, UC Berkeley, UIUC; NOT in the list \u2014 UT Austin, UW, UW\u2013Madison, UMN, Penn State, Penn, NYU, Maryland. Coverage: tuition plus living costs (varies by school); 3\u20134 years. Applicants must first apply to the partner school\u2019s PhD programme themselves. The next cycle (117th year) may be too late for Fall 2028 entry.",
+            "zh": "116 年簡章於 2026 年 10 月 21 日公告；報名 2026 年 11 月 9 日至 12 月 2 日，已截止。補件至 12 月 23 日；結果 2027 年 1 月 13 日；合作學校審查 2027 年 2–6 月。22 所合作學校；目標學校對照：在名單內——MIT、Cornell、UC Berkeley、UIUC；不在名單內——UT Austin、UW、UW–Madison、UMN、Penn State、Penn、NYU、Maryland。補助學費加生活費（依學校而異），3–4 年。下一週期（117 年）時程可能趕不上 2028 秋入學。"
+          },
+          "link": "https://www.scholarship.moe.gov.tw/top100"
+        },
+        {
+          "name": { "en": "Study Abroad Scholarship (GSSA)", "zh": "留學獎學金甄試（GSSA）" },
+          "status": {
+            "en": "116th-year brochure not yet published as of 10 December 2026",
+            "zh": "116 年簡章截至 2026 年 12 月 10 日尚未公告"
+          },
+          "details": {
+            "en": "Pure document review (no written exam, no interview); the research plan counts for 40% (2026 rules). 115th-year cycle: brochure 29 December 2025; registration 16 January \u2013 13 February 2026; results 1 June 2026; 225 places. General: USD 16,000/year, maximum 2 years; low- and lower-middle-income, Indigenous and disabled students: USD 30,000/year, maximum 3 years; special education: USD 20,000/year. A formal PhD admission offer is required before applying; applicants must self-certify the department/field ranking (not the university\u2019s overall ranking). By 115th-year timing, expect a late-December 2026 to January 2027 announcement and January\u2013February 2027 registration (unconfirmed projection).",
+            "zh": "純書面審查（無筆試、無面試），研究計畫占 40%（2026 年規定）。115 年週期：簡章 2025 年 12 月 29 日；報名 2026 年 1 月 16 日至 2 月 13 日；放榜 2026 年 6 月 1 日；名額 225 名。一般組每年 1.6 萬美元、最長 2 年；勵學優秀／原住民／身心障礙每年 3 萬美元、最長 3 年；特殊教育每年 2 萬美元。申請前須取得正式博士錄取通知。依 115 年時程推估，約 2026 年 12 月底至 2027 年 1 月公告、2027 年 1–2 月報名（未確認的推估）。"
+          },
+          "link": null
+        },
+        {
+          "name": { "en": "Fulbright Taiwan \u2014 Graduate Study Award", "zh": "\u5085\u723e\u5e03\u840a\u7279\u53f0\u7063學人計畫——研究所獎助金" },
+          "status": {
+            "en": "Fall 2028 cycle not yet announced; deadline about 1 August 2027 (unconfirmed)",
+            "zh": "2028 秋週期尚未公告，截止日約 2027 年 8 月 1 日（未確認）"
+          },
+          "details": {
+            "en": "Current page is the Fall 2027 cycle; applications closed 1 August 2026. Up to 13 awards (general: up to 9). General award: monthly stipend USD 2,831\u20134,300 for 12 months, renewable for a second year; USD 3,000 settling allowance; IIE placement (up to 5 universities). Full-scholarship partner schools (PhD): Rice, Yale, and others \u2014 none is a target school. Eligibility (Fall 2027 cycle): resided in Taiwan August 2026 \u2013 July 2027; bachelor\u2019s degree by June 2027 (master\u2019s preferred); TOEFL iBT 100 or IELTS Academic 7.0 (taken after September 2025); GRE/GMAT required (after September 2022); not currently studying in the US. J-visa with a 2-year home-residency requirement (212(e)).",
+            "zh": "目前網頁為 2027 秋週期，申請已於 2026 年 8 月 1 日截止。名額最多 13 名（一般組最多 9 名）。一般組：每月生活津貼 2,831–4,300 美元，為期 12 個月，可續第二年；安家費 3,000 美元；由 IIE 安置（最多 5 所大學）。全額獎學金合作學校（博士）：萊斯、耶魯等，皆非目標學校。資格（2027 秋週期）：2026 年 8 月至 2027 年 7 月居住於台灣；托福 iBT 100 分或 IELTS 學術組 7.0 分；須提供 GRE／GMAT；持 J 簽證，須履行兩年返國居住要求（212(e)）。"
+          },
+          "link": "https://www.fulbright.org.tw/graduate-study-grants/"
+        },
+        {
+          "name": { "en": "MIT DUSP PhD", "zh": "MIT DUSP 博士" },
+          "status": {
+            "en": "Deadline confirmed: 15 December 2027, 11:59 PM ET; applications open 1 September 2027",
+            "zh": "截止日已確認：2027 年 12 月 15 日美東時間 23:59；2027 年 9 月 1 日開放申請"
+          },
+          "details": {
+            "en": "IELTS minimum 7; GRE optional; fee-waiver request deadline 4 December. Full-funding guarantee not confirmed from the MIT OGE page (\u201cfunding may vary by program\u201d). Re-verify the deadline when the cycle opens 1 September 2027.",
+            "zh": "IELTS 最低 7 分，GRE 選交，費用減免申請截止日為 12 月 4 日。MIT OGE 頁面未確認全額資助保證（「各計畫資助情形可能不同」）。2027 年 9 月 1 日開放時再確認截止日。"
+          },
+          "link": "https://oge.mit.edu/programs/urban-studies-and-planning/"
+        },
+        {
+          "name": { "en": "Other schemes \u2014 low or no relevance", "zh": "其他計畫——關聯性低或無" },
+          "status": {
+            "en": "Not applicable at the application stage for GeoAI",
+            "zh": "申請階段的 GeoAI 不適用"
+          },
+          "details": {
+            "en": "CCKF Dissertation Fellowships for ROC Students Abroad: final-year PhD students in China Studies only; up to USD 25,000; 2026 cycle closed 15 October 2026. NSTC doctoral research abroad: for PhD students already enrolled at least 1 year in a Taiwan university, 7\u201312 months abroad; 116th-year applications closed 31 July 2026. The MOE Taiwan Scholarship and TaiwanICDF scholarships are for foreign students coming TO Taiwan, not for Taiwan students going to the US.",
+            "zh": "蔣經國基金會博士論文獎學金：僅限中國研究領域的應屆博士生，最高 2.5 萬美元，2026 年週期已於 10 月 15 日截止。國科會博士生赴國外研究：限已在台灣就讀博士一年以上者，116 年申請已截止。台灣獎學金與 ICDF 獎學金是給外籍生來台就學，不是給台灣學生赴美，請勿混淆。"
+          },
+          "link": "http://www.cckf.org/en/about"
+        }
+      ],
+      "new_hires": {
+        "status": {
+          "en": "None found; none verifiable yet (December 2026 \u2014 announcements come in spring\u2013summer 2027). Re-check mid-2027.",
+          "zh": "目前未發現；2026 年 12 月尚無法確認（公告通常在 2027 年春夏出現），2027 年中再查。"
+        },
+        "context": {
+          "en": "Chiang lab: Yijun Lin (PhD 2026 \u2192 Assistant Professor, SIU Carbondale, Fall 2026). Mai lab: Zhangyu Wang (PhD 2025 \u2192 Assistant Professor in Spatial Computing, University of Maine, 2025); Jielu Zhang (PhD 2025 \u2192 Harvard postdoc, now Assistant Professor at Kennesaw State per the SEAI page \u2014 KSU directory listing not independently verified); Nemin Wu (PhD 2026 \u2192 Google X). Song Gao lab: Yuhao Kang (PhD 2023 \u2192 Assistant Professor, UT Austin 2024); Jinmeng Rao \u2192 Google X / DeepMind; Jake Kruse \u2192 cofounder, Inquisita; Yuhan Ji \u2192 Esri; Yunlei Liang \u2192 Capital One. Watch for mid-2027: Chiang lab\u2019s Zekun Li and Min Namgung; Mai lab\u2019s Qian Cao and Minsoo Joo; Gao lab\u2019s current PhD candidates.",
+          "zh": "Chiang 實驗室：Yijun Lin（2026 年博士 → 2026 秋 SIU 助理教授）。Mai 實驗室：Zhangyu Wang（2025 年博士 → 緬因大學助理教授）、Jielu Zhang（2025 年博士 → 肯尼索州立大學助理教授，據實驗室頁面）、Nemin Wu（2026 年博士 → Google X）。Song Gao 實驗室：Yuhao Kang（2023 年博士 → 2024 年 UT Austin 助理教授）等人已取得教職或進入業界。2027 年中留意：Chiang 實驗室的 Zekun Li、Min Namgung；Mai 實驗室的 Qian Cao、Minsoo Joo；Gao 實驗室的在學博士生。"
+        }
+      },
+      "unverified": [
+        {
+          "en": "116th-year MOE Government Scholarship brochure (registration dates, interview dates, amounts, matching fields, top-100 rule, return-service years) \u2014 expected early 2027.",
+          "zh": "116 年公費留考簡章（報名日期、面試日期、金額、對應學門、前百大規則、返國服務年限），預定 2027 年上旬公告。"
+        },
+        {
+          "en": "116th-year GSSA brochure \u2014 expected late December 2026 \u2013 January 2027.",
+          "zh": "116 年留學獎學金簡章，預定 2026 年 12 月底至 2027 年 1 月公告。"
+        },
+        {
+          "en": "Fulbright Taiwan Fall 2028 cycle \u2014 expected mid-2027 announcement, deadline about 1 August 2027 (unconfirmed).",
+          "zh": "傅爾布萊特 2028 秋週期，預定 2027 年中公告，截止日約 2027 年 8 月 1 日（未確認）。"
+        },
+        {
+          "en": "117th-year Top-100 Cooperation Scholarship brochure (about October 2027) \u2014 timing may be too late for Fall 2028 entry.",
+          "zh": "117 年百大合作獎學金簡章（約 2027 年 10 月），時程可能趕不上 2028 秋入學。"
+        },
+        {
+          "en": "Whether MOE accepts top-100 in ANY of QS / THE / U.S. News (matters for Maryland, top-100 only via U.S. News).",
+          "zh": "教育部是否接受 QS／THE／U.S. News 三種排名中的任一種（影響馬里蘭大學）。"
+        },
+        {
+          "en": "Fall 2028 recruiting notices for all advisors \u2014 re-check mid-2027.",
+          "zh": "所有顧問的 2028 秋招生公告，2027 年中再查。"
+        },
+        {
+          "en": "Shaowen Wang I-GUIDE renewal beyond 2021\u20132026; Bo Zhao 2026 grants; Sevtsuk / Yabe 2026 grants; Chiang promotion (Professor vs Associate Professor); Xie promotion; Jielu Zhang KSU directory listing; Zekun Li (Chiang lab) current position.",
+          "zh": "Wang 的 I-GUIDE 續約、Zhao 2026 年計畫、Sevtsuk／Yabe 2026 年計畫、Chiang 與 Xie 的職稱、Jielu Zhang 的 KSU 名錄、Zekun Li（Chiang 實驗室）現職。"
+        },
+        {
+          "en": "Penn State Geography Fall 2028 deadline; Penn CPLN, Berkeley DCP, UCSB Geography, and NYU Tandon Urban Systems Fall 2028 deadlines (all currently Fall 2027 cycle dates only).",
+          "zh": "賓州州立、賓大、柏克萊、UCSB、NYU 的 2028 秋截止日（目前僅有 2027 秋週期日期）。"
+        },
+        {
+          "en": "MIT DUSP full-funding guarantee not confirmed from the OGE page (\u201cfunding may vary by program\u201d).",
+          "zh": "MIT DUSP 的全額資助保證未經 OGE 頁面確認（「各計畫資助情形可能不同」）。"
+        }
+      ],
+      "sources": [
+        { "label": { "en": "Wenfei Xu — Urban Data Research Lab", "zh": "Wenfei Xu——都市數據研究實驗室" }, "link": "https://www.urbandataresearchlab.org/" },
+        { "label": { "en": "MOE 116th-year Government Scholarship announcement", "zh": "教育部 116 年\u516c\u8cbb\u7559\u8003\u516c告" }, "link": "https://depart.moe.edu.tw/ed2500/News_Content.aspx?n=79D4CEEC271FCB57&s=C0C01E489E479018&Create=1" },
+        { "label": { "en": "MOE Top-100 Cooperation Scholarship", "zh": "教育部百大合作獎學金" }, "link": "https://www.scholarship.moe.gov.tw/top100" },
+        { "label": { "en": "TaiwanGPS — Top-100 Cooperation Scholarship", "zh": "TaiwanGPS——百大合作獎學金" }, "link": "https://twgps.moe.edu.tw/Post/31758" },
+        { "label": { "en": "MIT DUSP (OGE)", "zh": "麻省理工學院 DUSP（研究生教育辦公室）" }, "link": "https://oge.mit.edu/programs/urban-studies-and-planning/" },
+        { "label": { "en": "Gengchen Mai — SEAI Lab, join us", "zh": "Gengchen Mai——SEAI 實驗室招募頁面" }, "link": "https://sites.utexas.edu/seai/join-us/" },
+        { "label": { "en": "Yuhao Kang — GISense Lab, open positions", "zh": "Yuhao Kang——GISense 實驗室職缺" }, "link": "https://sites.utexas.edu/gisense/openpositions/" },
+        { "label": { "en": "Zhenlong Li — Penn State Geography recruitment", "zh": "Zhenlong Li——賓州州立大學地理系招生" }, "link": "https://www.geog.psu.edu/graduate/recruitment" },
+        { "label": { "en": "Shaowen Wang — UIUC GGIS graduate programs", "zh": "Shaowen Wang——伊利諾大學香檳分校地理與 GIScience 研究所" }, "link": "https://ggis.illinois.edu/academics/graduate-programs/apply" },
+        { "label": { "en": "Bo Zhao — UW Geography graduate programs", "zh": "Bo Zhao——華盛頓大學地理研究所" }, "link": "https://geography.washington.edu/graduate-programs" },
+        { "label": { "en": "Yiqun Xie — personal site", "zh": "Yiqun Xie——個人網站" }, "link": "https://www.terpconnect.umd.edu/~xie/" },
+        { "label": { "en": "Jinhua Zhao — JTL openings", "zh": "Jinhua Zhao——JTL 實驗室職缺" }, "link": "https://mobility.mit.edu/openings/" },
+        { "label": { "en": "Xiaojiang Li — Urban Spatial Informatics Lab", "zh": "Xiaojiang Li——都市空間資訊實驗室" }, "link": "https://www.urbanspatial.info/" },
+        { "label": { "en": "Yijun Lin — SIU new faculty 2026", "zh": "Yijun Lin——南伊利諾大學 2026 年新進教師" }, "link": "https://provost.siu.edu/about/new-faculty/tenure-faculty-2026.php" },
+        { "label": { "en": "Shih-Lung Shaw — UTK Geography graduate apply", "zh": "Shih-Lung Shaw——田納西大學地理研究所申請" }, "link": "https://geography.utk.edu/graduate/apply/" },
+        { "label": { "en": "Jina Kim — personal site", "zh": "Jina Kim——個人網站" }, "link": "https://jina-kim.github.io/" },
+        { "label": { "en": "Fulbright Taiwan — Graduate Study Award", "zh": "傅爾布萊特台灣——研究所獎助金" }, "link": "https://www.fulbright.org.tw/graduate-study-grants/" },
+        { "label": { "en": "CCKF — Dissertation Fellowships", "zh": "蔣經國基金會——博士論文獎學金" }, "link": "http://www.cckf.org/en/about" }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "authors": { "en": "Chen Chu, Zhaonan Wang, Cyrus Shahabi, Hengcai Zhang, Feng Lu. Geoawesome summary, 10 December 2026", "zh": "Chen Chu、Zhaonan Wang、Cyrus Shahabi、Hengcai Zhang、Feng Lu。Geoawesome 摘要，2026 年 12 月 10 日" },
+          "gap": {
+            "en": "Random train–test splits leak nearby places into the test set, flattering models; evaluations rarely separate geospatial memory (recovering an association seen in training) from spatial generalisation (predicting for a place outside the observed coverage).",
+            "zh": "隨機切分的訓練—測試集會讓鄰近地點洩漏進測試集，高估模型表現；既有評估很少區分「地理記憶」（回想訓練中見過的關聯）與「空間推論」（對觀測範圍外地點的預測）。"
+          },
+          "link": "https://geoawesome.com/llm-geospatial-memory-spatial-generalization/",
+          "method": {
+            "en": "The authors built about 226,000 (Los Angeles) and 220,000 (London) Airbnb location–description pairs and held out whole 20% spatial blocks instead of random listings, comparing textual coordinates, geohashes, grid IDs, a continuous 144-dimensional Geo2Vec spatial token, and a hybrid, across GPT-OSS-20B, Qwen3.5-9B and Gemma-4-12B.",
+            "zh": "作者以 Airbnb 房源建立約 22.6 萬筆（洛杉磯）與 22 萬筆（倫敦）地點—描述配對，整塊保留 20% 的空間區塊作為測試集（而非隨機抽取房源），比較文字座標、geohash、網格編號、連續 144 維 Geo2Vec 空間 token 與混合表示法，橫跨 GPT-OSS-20B、Qwen3.5-9B 與 Gemma-4-12B。"
+          },
+          "result": {
+            "en": "In held-out blocks the continuous and hybrid representations generally beat plain textual coordinates. Downstream text-to-location grounding gains were modest — under one percentage point in point-level hit rate in the best configuration. The arXiv ID of the preprint was not exposed in the source page, so the Geoawesome summary is linked here.",
+            "zh": "在保留區塊中，連續與混合表示法普遍勝過純文字座標；但下游文字到地點的定位增益不大，最佳設定下點級命中率提升不到一個百分點。來源頁面未顯示該預印本的 arXiv 編號，因此此處連結 Geoawesome 摘要。"
+          },
+          "rq": {
+            "en": "Can a large language model truly generalise spatially to places it has never seen, or is it merely recalling location–description pairs absorbed during training?",
+            "zh": "大型語言模型能不能真正對沒見過的地方做空間推論，還是只是在回想訓練時吸收過的地點—描述配對？"
+          },
+          "title": {
+            "en": "Can an LLM Understand an Unseen Place, or Is It Just Remembering the Map?",
+            "zh": "LLM 真能理解沒見過的地方，還是只是在背地圖？"
+          },
+          "why": {
+            "en": "Fluent geographic text is not operational spatial knowledge — a warning that matters directly for governed GeoAI agents: a confident answer about a place is not proof of spatial reasoning, and evaluations for a dengue-surveillance agent must test unseen areas, not memorised ones.",
+            "zh": "流利的地理文字不等於可操作的空間知識——這對治理型 GeoAI 代理人是直接警示：對某地自信的回答並非空間推理的證明；登革熱監測代理人的評估必須測試未見過的區域，而非背過的地點。"
+          }
+        },
+        {
+          "authors": { "en": "Guangyuan Weng, Minsuk Kim, Yong-Yeol Ahn, Esteban Moro. Science Advances, Vol. 12, Issue 50, eaeh6518, 9 December 2026", "zh": "Guangyuan Weng、Minsuk Kim、Yong-Yeol Ahn、Esteban Moro。Science Advances，第 12 卷第 50 期，eaeh6518，2026 年 12 月 9 日" },
+          "gap": {
+            "en": "Traditional barrier studies relied on small case studies and visible physical obstacles; invisible demographic and institutional factors were overlooked, leaving an incomplete picture of urban accessibility.",
+            "zh": "傳統障礙研究多為小型個案且只看得見的物理障礙，忽略了看不見的人口與制度因素，對都市可及性的理解並不完整。"
+          },
+          "image": {
+            "alt": {
+              "en": "Figure 1: Understanding mobility barriers through human movement patterns and spatial embeddings — an example trajectory in Boston, mobility flows against embedding and geographic distance, the Word2Vec embedding process, and R² by city.",
+              "zh": "圖 1：以人類移動模式與空間嵌入理解移動障礙——波士頓軌跡範例、人流與嵌入距離及地理距離的關係、Word2Vec 嵌入流程，以及各城市的 R²。"
+            },
+            "credit": { "en": "Weng et al., Science Advances 2026", "zh": "Weng 等，Science Advances，2026 年" },
+            "url": "https://www.science.org/cms/10.1126/sciadv.aeh6518/asset/eafaf1e1-5938-4d58-aeb3-2a9a264f6a25/assets/images/large/sciadv.aeh6518-f1.jpg"
+          },
+          "link": "https://doi.org/10.1126/sciadv.aeh6518",
+          "method": {
+            "en": "The authors trained Word2Vec-style neural embeddings on 25.4 million anonymised trajectories across 11 US cities (about 90 million people) to define a functional, behaviour-based distance between neighbourhoods, and compared it with a gravity-model baseline using geographic distance.",
+            "zh": "作者以 11 座美國城市、2,540 萬筆匿名軌跡（約 9,000 萬人）訓練 Word2Vec 式神經嵌入，定義鄰里之間以行為為基礎的功能距離，並與使用地理距離的重力模型基線比較。"
+          },
+          "result": {
+            "en": "Embedding distance explained flows far better than geographic distance (R² 0.61 vs 0.33 in Boston). The strongest predictors of barriers were amenity differences, administrative borders, and residential segregation by race and income; physical infrastructure played a more limited role, and barrier-crossing was stratified by diversity, income and transit use.",
+            "zh": "嵌入距離解釋人流的能力遠勝地理距離（波士頓 R² 0.61 對 0.33）。障礙最強的預測因子是設施差異、行政邊界，以及種族與所得的居住隔離；物理基礎設施的作用較有限，且跨越障礙的情形依多樣性、所得與大眾運輸使用而分層。"
+          },
+          "rq": {
+            "en": "What constrains urban mobility beyond physical distance, and can invisible social and institutional barriers be detected at scale?",
+            "zh": "除了物理距離之外，是什麼限制了城市移動？看不見的社會與制度障礙能否大規模被偵測？"
+          },
+          "title": {
+            "en": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
+            "zh": "超越距離：移動神經嵌入揭示城市空間中可見與不可見的障礙"
+          },
+          "why": {
+            "en": "This is the most scalable evidence yet that segregation shapes access beyond distance — directly relevant to spatial fairness work: a mobility model that only uses distance will systematically miss the barriers that matter most for disadvantaged neighbourhoods, and the same embedding logic can expose hidden structure in dengue-relevant movement data.",
+            "zh": "這是迄今最具規模的證據，顯示隔離超越距離本身形塑可及性——與空間公平性工作直接相關：只用距離的移動模型會系統性地忽略對弱勢鄰里最重要的障礙；同樣的嵌入邏輯也能揭露登革熱相關移動資料中的隱藏結構。"
+          }
+        },
+        {
+          "authors": { "en": "P.-S. Lin, C.-H. Chen, W.-L. Liu, T.-H. Wen, Y.-C. Lu, L. W. Chen, H.-Y. Yuan, Y.-H. Kung. International Journal of Health Geographics, 25(1), Article 49, 9 July 2026", "zh": "P.-S. Lin、C.-H. Chen、W.-L. Liu、T.-H. Wen、Y.-C. Lu、L. W. Chen、H.-Y. Yuan、Y.-H. Kung。International Journal of Health Geographics，25(1)，文章編號 49，2026 年 7 月 9 日" },
+          "gap": {
+            "en": "Density clustering methods such as DBSCAN and kernel density estimation struggle with varying densities in the early stage of epidemics and do not reveal the direction in which an outbreak is expanding.",
+            "zh": "DBSCAN 與核密度估計等密度分群方法在疫情早期密度不均時表現不佳，且無法揭示疫情擴散的方向。"
+          },
+          "image": {
+            "alt": {
+              "en": "Figure 2 from the dengue ellipse-shaped transmission hotspot paper (Lin et al., International Journal of Health Geographics 2026).",
+              "zh": "登革熱橢圓形傳播熱點論文圖 2（Lin 等，International Journal of Health Geographics 2026）。"
+            },
+            "credit": { "en": "Lin et al., International Journal of Health Geographics 2026", "zh": "Lin 等，International Journal of Health Geographics，2026 年" },
+            "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12942-026-00481-7/MediaObjects/12942_2026_481_Fig2_HTML.png"
+          },
+          "link": "https://doi.org/10.1186/s12942-026-00481-7",
+          "method": {
+            "en": "The authors combine a Knox test for space–time interaction (strongest clustering within 200 m and 14 days in the Kaohsiung 2014 data), a quadtree for efficient micro-cluster detection, and eigenvalue/eigenvector decomposition to turn micro-clusters into ellipse-shaped transmission hotspots whose size and orientation show dispersion and diffusion direction.",
+            "zh": "作者結合 Knox 時空交互檢定（在 2014 年高雄資料中，200 公尺／14 天內聚集最強）、四叉樹高效偵測微群聚，再以特徵值／特徵向量分解將微群聚轉為橢圓形傳播熱點，橢圓的大小與方向呈現擴散範圍與方向。"
+          },
+          "result": {
+            "en": "Applied to 31,189 confirmed cases in Kaohsiung (13,582 in 2014 and 17,607 in 2015), the ellipses revealed the expansion pattern and orientation of the outbreak more effectively than density clustering, giving a GIS surveillance tool for early vector-control targeting. The study was motivated in part by dengue in Taiwan.",
+            "zh": "應用於高雄 31,189 例確診病例（2014 年 13,582 例、2015 年 17,607 例），橢圓比密度分群更有效地揭示疫情擴張模式與方向，為早期病媒防治鎖定提供 GIS 監測工具。本研究部分動機來自台灣登革熱。"
+          },
+          "rq": {
+            "en": "How can the early spatiotemporal spread of dengue be characterised so that control can target areas before they become hotspots, when standard clustering obscures the direction of spread?",
+            "zh": "登革熱早期的時空擴散如何刻畫，才能在區域成為熱點之前就鎖定防治目標，而標準分群方法又遮蔽了擴散方向？"
+          },
+          "title": {
+            "en": "Characterizing spatiotemporal spread of infectious diseases using ellipse-shaped transmission hotspots: application to dengue virus outbreaks",
+            "zh": "以橢圓形傳播熱點刻畫傳染病時空擴散：登革熱爆發應用"
+          },
+          "why": {
+            "en": "This is a directly usable GIS surveillance method for dengue control: ellipses turn case points into a directional early-warning map, so cleaning and vector control can be aimed ahead of the outbreak rather than at where cases already are.",
+            "zh": "這是可直接用於登革熱防治的 GIS 監測方法：橢圓把病例點轉為有方向的早期預警地圖，讓孳生源清除與病媒防治能瞄準疫情將去之處，而非病例已經所在之處。"
+          }
+        },
+        {
+          "authors": { "en": "Yunqi Zhou, Chengjie Jiang, Haowen Zheng, Xitian Wang, Shouzheng Xu, Zexing Long, Letian Shi, Xiaofeng Fan, Jiafeng Yan, Sihang Zhao, Chun Yuan, Jing Li. arXiv:2612.13625, 8 December 2026", "zh": "Yunqi Zhou、Chengjie Jiang、Haowen Zheng、Xitian Wang、Shouzheng Xu、Zexing Long、Letian Shi、Xiaofeng Fan、Jiafeng Yan、Sihang Zhao、Chun Yuan、Jing Li。arXiv:2612.13625，2026 年 12 月 8 日" },
+          "gap": {
+            "en": "Dense attention wastes computation on irrelevant regions, and existing benchmarks do not test the multi-step reasoning that ultra-high-resolution imagery demands.",
+            "zh": "稠密注意力把算力浪費在無關區域，且既有基準未測試超高解析度影像所需的多步推理。"
+          },
+          "link": "https://arxiv.org/abs/2612.13625",
+          "method": {
+            "en": "FOVIS introduces Foveated Attention — visual tokens organised into 2D spatial chunks, with Foveal Routing (affinity plus intent-guided scoring) focusing computation on task-relevant chunks — plus a new R³-VQA benchmark (2,000 samples, 5 reasoning types), built on Qwen3-VL-8B.",
+            "zh": "FOVIS 提出注視注意力——視覺 token 組織為二維空間區塊，以注視路由（親和度加意圖導引評分）把算力集中於任務相關區塊——並新增 R³-VQA 基準（2,000 筆樣本、5 種推理類型），基底模型為 Qwen3-VL-8B。"
+          },
+          "result": {
+            "en": "FOVIS tops three existing ultra-high-resolution remote-sensing benchmarks and R³-VQA, improving the four-benchmark average by 18.7% relative to its base model.",
+            "zh": "FOVIS 在三個既有超高解析度遙感基準與 R³-VQA 上均居首，四個基準平均較基底模型相對提升 18.7%。"
+          },
+          "rq": {
+            "en": "How can foundation models reason over ultra-high-resolution remote-sensing imagery when the critical evidence is small, sparse and spatially distributed?",
+            "zh": "當關鍵證據小而稀疏、散布各處時，基礎模型如何對超高解析度遙感影像進行推理？"
+          },
+          "title": {
+            "en": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+            "zh": "FOVIS：超高解析度遙感推理的注視視覺"
+          },
+          "why": {
+            "en": "For remote-sensing work where the signal is a small feature in a huge scene — a breeding site, a rooftop, a road segment — foveated reasoning is the difference between a model that scans everything and one that looks where it matters. The time saved is still modest: end-to-end latency fell 4.3% at 10K × 10K pixels and barely changed at lower resolutions.",
+            "zh": "對遙感工作而言，訊號往往是巨大場景中的小特徵——孳生源、屋頂、路段——注視推理決定了模型是漫無目的地掃描一切，還是看向關鍵之處。不過省下的時間有限：在 10K × 10K 像素下，整體延遲只減少 4.3%，較低解析度時幾乎沒有差別。"
+          }
+        },
+        {
+          "authors": { "en": "Yuru Jia, Valerio Marsocci, Maarten Vergauwen, Andrea Nascetti. arXiv:2612.13028v1, 8 December 2026", "zh": "Yuru Jia、Valerio Marsocci、Maarten Vergauwen、Andrea Nascetti。arXiv:2612.13028v1，2026 年 12 月 8 日" },
+          "gap": {
+            "en": "Naive concatenation of representations ignores where, and from which source, to read at each location.",
+            "zh": "天真地串接表徵，忽略了在每個位置該從何處、向哪個來源讀取。"
+          },
+          "link": "https://arxiv.org/abs/2612.13028v1",
+          "method": {
+            "en": "PinMix is a lightweight framework (about 0.26M trainable parameters) that treats fusion as an image-guided readout at each queried location, jointly attending to nearby tokens across heterogeneous representations.",
+            "zh": "PinMix 是輕量框架（可訓練參數約 26 萬），把融合視為在每個查詢位置的影像導引讀取，跨異質表徵共同關注鄰近 token。"
+          },
+          "result": {
+            "en": "Across seven dense-prediction benchmarks it consistently beat individual representations and established fusion methods — for example +17.3% crop-mapping mIoU on PASTIS-HD and −15.2% canopy-height MAE on Open-Canopy-Small versus feature concatenation.",
+            "zh": "在七個密集預測基準上，PinMix 持續勝過個別表徵與既有融合方法——例如在 PASTIS-HD 作物製圖 mIoU 較特徵串接提升 17.3%，在 Open-Canopy-Small 樹冠高度 MAE 降低 15.2%。"
+          },
+          "rq": {
+            "en": "How can the growing ecosystem of pretrained geospatial representations — foundation models and precomputed Earth embeddings — be combined, when each offers a different view of the same landscape?",
+            "zh": "預訓練地理空間表徵（基礎模型與預先算好的地球嵌入）的生態系日益龐大，各自呈現同一地景的不同面向，該如何把它們結合起來？"
+          },
+          "title": {
+            "en": "PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations",
+            "zh": "PinMix：影像導引、座標式的地理空間基礎表徵融合"
+          },
+          "why": {
+            "en": "As geospatial foundation models multiply, the bottleneck shifts from pretraining another model to combining the ones that exist — PinMix does that with a quarter of a million parameters, which makes it practical for a single lab to deploy.",
+            "zh": "隨著地理空間基礎模型越來越多，瓶頸從「再預訓練一個模型」轉向「如何組合現有模型」——PinMix 只用約 26 萬參數就做到這點，單一實驗室也能實際部署。"
+          }
+        },
+        {
+          "authors": { "en": "Jimin Hwang, Hunsoo Song. arXiv:2612.13604v1, 8 December 2026; accepted in ISPRS Journal of Photogrammetry and Remote Sensing", "zh": "Jimin Hwang、Hunsoo Song。arXiv:2612.13604v1，2026 年 12 月 8 日；已獲 ISPRS Journal of Photogrammetry and Remote Sensing 接受" },
+          "gap": {
+            "en": "It was unclear whether foundation embeddings help terrain refinement at all, and whether the fusion design matters.",
+            "zh": "基礎模型嵌入是否真有助於地形精煉、融合設計是否重要，此前並不清楚。"
+          },
+          "link": "https://arxiv.org/abs/2612.13604v1",
+          "method": {
+            "en": "Using AlphaEarth embeddings as auxiliary context for GLO-30-to-terrain residual learning across 113 US areas (USGS 3DEP 10 m DTM as reference), the authors compared AlphaEarth against Sentinel-1/2 composites under random and Leave-One-Ecoregion-Out splits and three fusion designs.",
+            "zh": "作者以 AlphaEarth 嵌入作為 GLO-30 至地形殘差學習的輔助脈絡，橫跨美國 113 個區域（以 USGS 3DEP 10 公尺 DTM 為參考），在隨機切分與留一生態區切分下，比較 AlphaEarth 與 Sentinel-1/2 合成影像及三種融合設計。"
+          },
+          "result": {
+            "en": "With DualBranch-FiLM (DEM-centric modulation), using AlphaEarth instead of Sentinel-1/2 composites cut random-split RMSE from 2.35 m to 1.95 m and Leave-One-Ecoregion-Out macro-averaged RMSE from 3.14 m to 2.61 m.",
+            "zh": "以 DualBranch-FiLM（以 DEM 為中心的調制）融合時，改用 AlphaEarth 取代 Sentinel-1/2 合成影像，使隨機切分 RMSE 從 2.35 公尺降至 1.95 公尺，留一生態區切分的平均 RMSE 從 3.14 公尺降至 2.61 公尺。"
+          },
+          "rq": {
+            "en": "Can geospatial foundation-model embeddings refine coarse global DEMs (Copernicus GLO-30) into bare-earth terrain models, which otherwise retain DSM-like biases over vegetation and buildings?",
+            "zh": "地理空間基礎模型嵌入能否把粗糙的全球 DEM（Copernicus GLO-30）精煉為裸地地形模型，否則其在植被與建物上仍帶有類 DSM 的偏差？"
+          },
+          "title": {
+            "en": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
+            "zh": "以地理空間基礎模型嵌入由全球高程產品製作高解析度地形圖"
+          },
+          "why": {
+            "en": "Terrain underpins flood, landslide and vector-habitat modelling, and global DEMs are the only option in many dengue-endemic regions — this shows foundation-model embeddings can sharpen them without new surveys, and that the gain holds in unseen ecoregions.",
+            "zh": "地形是洪水、山崩與病媒棲地建模的基礎，而在許多登革熱流行地區全球 DEM 是唯一選擇——這項工作顯示基礎模型嵌入能在無需新測量的情況下銳化 DEM，且增益在未見過的生態區依然成立。"
+          }
+        },
+        {
+          "authors": { "en": "Guicheng Li, Yao Yao, Zhihui Hu, Qia Zhu, Kunkun Zhu, Chenglong Zeng, Qingfeng Guan. International Journal of Geographical Information Science, published online 7 December 2026", "zh": "Guicheng Li、Yao Yao、Zhihui Hu、Qia Zhu、Kunkun Zhu、Chenglong Zeng、Qingfeng Guan。International Journal of Geographical Information Science，2026 年 12 月 7 日線上發表" },
+          "gap": {
+            "en": "Single-semantic POI methods miss the geographic heterogeneity of parcels, and labelled parcel data are scarce.",
+            "zh": "單一語義的 POI 方法忽略地塊的地理異質性，而有標籤的地塊資料又很稀少。"
+          },
+          "link": "https://www.tandfonline.com/doi/abs/10.1080/13658816.2026.2772035",
+          "method": {
+            "en": "PMSF-PR is a self-supervised contrastive method fusing POI geographic semantics, hierarchical category semantics, and LLM-derived textual features, modelling geographic heterogeneity, applied at scale across China.",
+            "zh": "PMSF-PR 是自監督對比方法，融合 POI 地理語義、階層類別語義與 LLM 衍生的文字特徵，並建模地理異質性，在全中國尺度應用。"
+          },
+          "result": {
+            "en": "It outperformed single-semantic baselines on three downstream tasks: land-use classification accuracy +3.30–8.83%, GDP-estimation Pearson's R +28.37–46.31%, and population-density estimation R +4.00–5.58%.",
+            "zh": "在三項下游任務上勝過單一語義基線：土地利用分類準確率提升 3.30–8.83%，GDP 估計 Pearson's R 提升 28.37–46.31%，人口密度估計 R 提升 4.00–5.58%。"
+          },
+          "rq": {
+            "en": "How can precise, generalisable urban parcel representations be learned without labelled data, when most POI-based methods rely on a single semantic feature and annotations?",
+            "zh": "多數以 POI 為基礎的方法只依賴單一語義特徵與標註資料，如何在無標籤下學到精確且可泛化的城市地塊表徵？"
+          },
+          "title": {
+            "en": "Self-supervised urban parcel representation considering multi-semantic feature fusion of POIs",
+            "zh": "融合 POI 多語義特徵的自監督城市地塊表徵"
+          },
+          "why": {
+            "en": "Parcels are the unit at which zoning, exposure and service access are actually decided — a label-free representation that transfers across Chinese cities is a template for the same problem in any city, including the urban systems the reader studies.",
+            "zh": "地塊正是分區、暴露與服務可及性實際決定的單位——一種無標籤、可跨中國城市轉移的表徵，為任何城市的相同問題提供了範本，包括讀者研究的都市系統。"
+          }
+        },
+        {
+          "authors": { "en": "Jan Philipps, Barış Büyüktaş, Begüm Demir. arXiv:2612.11516, 7 December 2026; accepted at IEEE Geoscience and Remote Sensing Letters", "zh": "Jan Philipps、Barış Büyüktaş、Begüm Demir。arXiv:2612.11516，2026 年 12 月 7 日；已獲 IEEE Geoscience and Remote Sensing Letters 接受" },
+          "gap": {
+            "en": "Foundation models are built for single-date imagery; there was no backbone-agnostic way to give them long-range temporal modelling without retraining the whole model.",
+            "zh": "基礎模型為單一時相影像而建；此前沒有與骨幹無關的方法，能在不重訓整個模型的情況下賦予其長程時間建模能力。"
+          },
+          "link": "https://arxiv.org/abs/2612.11516",
+          "method": {
+            "en": "The framework pairs a foundation-model branch (lightweight temporal adaptation module for spatial/spectral features) with a temporal-modelling branch capturing long-range dependencies, fused through a learnable module and jointly fine-tuned.",
+            "zh": "框架將基礎模型分支（輕量時間適應模組，處理空間／光譜特徵）與捕捉長程依賴的時間建模分支配對，經可學習模組融合並共同微調。"
+          },
+          "result": {
+            "en": "On PASTIS and Sen4AgriNet with three state-of-the-art geospatial foundation models, it consistently improved segmentation across backbones, at some additional computational cost. Exact improvement figures are not stated in the source abstract, so no numerical margin is reported here.",
+            "zh": "在 PASTIS 與 Sen4AgriNet 上，搭配三種最先進的地理空間基礎模型，分割表現跨骨幹一致提升，但計算成本有所增加。來源摘要未提供確切的提升數字，因此此處不列出具體差距。"
+          },
+          "rq": {
+            "en": "How can pretrained geospatial foundation models be adapted to satellite image time series (SITS) segmentation, when they are strong on single-date imagery but weak at modelling temporal content?",
+            "zh": "預訓練地理空間基礎模型在單一時相影像上很強、卻弱於建模時間內容，如何把它們適應於衛星影像時間序列分割？"
+          },
+          "title": {
+            "en": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series",
+            "zh": "地理空間基礎模型的雙分支適應：衛星影像時間序列"
+          },
+          "why": {
+            "en": "Dengue and land-change monitoring are inherently temporal — a foundation model that only understands one date cannot track a season — and this adaptation pattern works with any backbone, so it can be reused as new GeoFMs appear.",
+            "zh": "登革熱與土地變遷監測本質上是時間性的——只懂單一時相的基礎模型無法追蹤季節變化——而這種適應模式適用於任何骨幹，可隨新 GeoFM 出現而重複使用。"
+          }
+        },
+        {
+          "authors": { "en": "Jing Li, Abed Matinpour, Manos Papagelis. arXiv:2612.04908, 3 December 2026", "zh": "Jing Li、Abed Matinpour、Manos Papagelis。arXiv:2612.04908，2026 年 12 月 3 日" },
+          "gap": {
+            "en": "Mobility forecasting models individual trajectories and omits interaction ordering, while mobility uncertainty admits multiple plausible futures that a single deterministic forecast cannot express.",
+            "zh": "移動預測模型只預測個人軌跡、忽略互動順序，且移動的不確定性容許多種可能的未來，單一確定性預測無法表達。"
+          },
+          "link": "https://arxiv.org/abs/2612.04908",
+          "method": {
+            "en": "The authors formalise Spatio-Temporal Interaction Order Prediction (ST-IOP) and propose InteractDiff (event-level discrete diffusion forecasting location transitions and dwell durations, deriving interactions from spatio-temporal overlap) plus InteractDiff++ (inference-time, reachability-constrained sampling of joint scenarios without retraining).",
+            "zh": "作者形式化時空互動順序預測（ST-IOP），提出 InteractDiff（事件級離散擴散，預測地點轉換與停留時間，再由時空重疊推導互動）與 InteractDiff++（推論時以可達性約束抽樣聯合情境，無需重訓）。"
+          },
+          "result": {
+            "en": "On three simulated datasets, InteractDiff beat strong trajectory baselines by about 30% in trajectory accuracy, up to about 40.5% in interaction F1 and about 16% in Kendall's tau, and it also led on two real-world datasets; InteractDiff++ recovered about 90% of ground-truth interactions across sampled scenarios.",
+            "zh": "在三個模擬資料集上，InteractDiff 較強軌跡基線在軌跡準確率上提升約 30%，互動 F1 最多提升約 40.5%，Kendall's tau 提升約 16%，在兩個真實資料集上也領先；InteractDiff++ 在抽樣情境中找回約 90% 的真實互動。"
+          },
+          "rq": {
+            "en": "Who meets whom, where, when, for how long and in what order — and can that be predicted, when existing mobility models mainly forecast individual trajectories and temporal link prediction often omits locations and durations?",
+            "zh": "誰在何時、何地、與誰相遇多久、順序為何——能否預測？既有移動模型主要預測個人軌跡，時間連結預測則常忽略地點與停留時間。"
+          },
+          "title": {
+            "en": "Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility",
+            "zh": "由人類移動進行確定性與機率性時空互動順序預測"
+          },
+          "why": {
+            "en": "Epidemic models need contacts, not just trajectories — predicting who meets whom, in what order, is the missing link between mobility data and transmission, and the probabilistic variant honestly reports that several futures are possible.",
+            "zh": "流行病模型需要的是接觸、而不只是軌跡——預測誰與誰相遇、順序為何，是連結移動資料與傳播的缺失環節；機率版本也誠實地指出多種未來皆有可能。"
+          }
+        },
+        {
+          "authors": { "en": "Jiyoon Pyo, Dongwon Jung, Zekun Li, Nayeon Kim, Muhao Chen, Yao-Yi Chiang. arXiv:2611.26787v1, 19 November 2026 (Chiang lab)", "zh": "Jiyoon Pyo、Dongwon Jung、Zekun Li、Nayeon Kim、Muhao Chen、Yao-Yi Chiang。arXiv:2611.26787v1，2026 年 11 月 19 日（Chiang 實驗室）" },
+          "gap": {
+            "en": "There was no scalable way to supervise the intermediate steps of spatial reasoning; final-answer supervision alone cannot tell whether the model's reasoning path was actually correct.",
+            "zh": "此前沒有可擴展的方法監督空間推理的中間步驟；只監督最終答案無法判斷模型的推理路徑是否真的正確。"
+          },
+          "link": "https://arxiv.org/abs/2611.26787v1",
+          "method": {
+            "en": "FARON (Fully Automated Reasoning Over spatial relatioNs) constructs synthetic 2D/3D scenes with explicit geometries and executes spatial queries deterministically, yielding exact intermediate sets and final answers — converted into natural-language reasoning traces for supervised fine-tuning, with execution-derived answers as verifiable rewards for reinforcement learning (GRPO).",
+            "zh": "FARON（全自動空間關係推理）建構具有明確幾何的合成 2D／3D 場景並確定性地執行空間查詢，得到精確的中間集合與最終答案——轉為自然語言推理軌跡供監督微調，並以執行衍生的答案作為強化學習（GRPO）的可驗證獎勵。"
+          },
+          "result": {
+            "en": "Trace-based supervised fine-tuning beat final-answer supervision, GRPO added further gains, and models transferred across external spatial-reasoning benchmarks and vision-language backbones without benchmark-specific fine-tuning. Exact accuracy figures are not stated in the source abstract, so no numerical margin is reported here.",
+            "zh": "基於軌跡的監督微調勝過只監督最終答案，GRPO 再進一步提升，且模型無需針對基準微調即可跨外部空間推理基準與視覺語言骨幹轉移。來源摘要未提供確切的準確率數字，因此此處不列出具體差距。"
+          },
+          "rq": {
+            "en": "How can large vision-language models be made reliable at multi-step spatial reasoning, when human-annotated visual data give only fixed relations and coarse localisation, so precise intermediate reasoning states are hard to supervise at scale?",
+            "zh": "人類標註的視覺資料只提供固定關係與粗略定位，難以大規模監督精確的中間推理狀態，大型視覺語言模型如何才能在多步空間推理上變得可靠？"
+          },
+          "title": {
+            "en": "Spatial Query Execution as Verifiable Rewards for Multi-step Spatial Reasoning (FARON)",
+            "zh": "以空間查詢執行作為多步空間推理的可驗證獎勵（FARON）"
+          },
+          "why": {
+            "en": "This is from the Chiang lab — one of the tracked advisors — and it is the most practical answer yet to the governance problem: if every intermediate reasoning step can be checked by executing a spatial query, an agent's spatial claims become auditable rather than asserted.",
+            "zh": "這篇來自受追蹤的 Chiang 實驗室，也是目前對治理問題最實際的回應：如果每一步中間推理都能以執行空間查詢來驗證，代理人的空間主張就變得可審計，而非僅憑斷言。"
+          }
+        }
+      ],
+      "kind": "digest",
+      "notes": [
+        {
+          "link": "https://arxiv.org/abs/2612.03025v1",
+          "summary": {
+            "en": "Interest-guided sampling with precomputed 'interest sidecars' reached a 0.15 validation-loss threshold using about 49% of the tokens of conventional sampling, and at a shared 5,000-step checkpoint gained +13.00 percentage points on EuroSAT accuracy and +11.50 points on DIOR-R detection mAP. (Wickrema et al., arXiv:2612.03025, 2 December 2026.)",
+            "zh": "以預先算好的「興趣側車」做興趣導引抽樣，達到 0.15 驗證損失閾值僅用傳統抽樣約 49% 的 token；在共同的 5,000 步檢查點，EuroSAT 準確率提升 13.00 個百分點，DIOR-R 偵測 mAP 提升 11.50 點。（Wickrema 等，arXiv:2612.03025，2026 年 12 月 2 日。）"
+          },
+          "title": {
+            "en": "Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing",
+            "zh": "Pale Blue Dot on a Dime：遙感基礎模型的高效預訓練"
+          }
+        },
+        {
+          "link": "https://link.springer.com/article/10.1007/s10707-026-00597-9",
+          "summary": {
+            "en": "Pre-trains a dual-layer Transformer on real trajectories, builds a region-centred geographic knowledge graph of POI types and substitutable regions, then decodes synthetic trajectories; outperformed baselines in Shenzhen and Shanghai experiments. (Bai et al., GeoInformatica, 26 November 2026.)",
+            "zh": "先以雙層 Transformer 在真實軌跡上預訓練，再建立以區域為中心的地理知識圖譜（POI 類型與可替代區域關係），解碼生成合成軌跡；在深圳與上海實驗中勝過基線。（Bai 等，GeoInformatica，2026 年 11 月 26 日。）"
+          },
+          "title": {
+            "en": "GeoKG-PTM: A trajectory generation method by integrating geographic knowledge graph and pretrained trajectory model",
+            "zh": "GeoKG-PTM：整合地理知識圖譜與預訓練軌跡模型的軌跡生成方法"
+          }
+        },
+        {
+          "link": "https://doi.org/10.1016/j.compenvurbsys.2026.102492",
+          "summary": {
+            "en": "Open-source library standardising heterogeneous graph construction across morphology, transport, mobility and proximity, demonstrated by clustering urban functions in Liverpool with a Graph Autoencoder. (Sato et al., Computers, Environment and Urban Systems, Vol. 130, 102492, December 2026 issue.)",
+            "zh": "開源函式庫，標準化橫跨形態、交通、移動與鄰近性的異質圖建構，以圖自編碼器在利物浦分群都市功能作示範。（Sato 等，Computers, Environment and Urban Systems 第 130 卷，102492，2026 年 12 月號。）"
+          },
+          "title": {
+            "en": "City2Graph: A Python library for Heterogeneous Graph Neural Networks and spatial analysis in urban systems",
+            "zh": "City2Graph：都市系統異質圖神經網路與空間分析的 Python 函式庫"
+          }
+        },
+        {
+          "link": "https://arxiv.org/html/2610.30660v1",
+          "summary": {
+            "en": "A deterministic controller retrieves public elevation, rainfall, soil, land-cover, exposure and infrastructure layers, extracts terrain depressions with discrete Morse theory and ranks basins; the LLM acts only at recorded decision points, with three human-in-the-loop checkpoints. In a College Park, Maryland case study the selected threshold reduced 278 raw terrain minima to 70 basins, with 77% of basin low points also identified as sinks by a separate D8 flow-routing model. (Tao et al., ACM SIGSPATIAL OASIS '26, 3–6 November 2026.)",
+            "zh": "確定性控制器擷取公開的高程、降雨、土壤、土地覆蓋、暴露與基礎設施圖層，以離散 Morse 理論提取地形窪地並排序流域；LLM 僅在記錄的決策點行動，另有三個人類介入檢查點。在馬里蘭大學學院市案例中，選定閾值將 278 個原始地形極小值減至 70 個流域，其中 77% 的流域低點亦被獨立的 D8 流向模型認定為匯點。（Tao 等，ACM SIGSPATIAL OASIS '26，2026 年 11 月 3–6 日。）"
+          },
+          "title": {
+            "en": "A Topology-Guided GeoAI Agentic Framework for Urban Flood Screening",
+            "zh": "拓撲導引的 GeoAI 代理框架用於都市洪水篩選"
+          }
+        }
+      ],
+      "summary": {
+        "en": "Coverage: GIScience, GeoAI, autonomous GIS and LLM agents for GIS, spatial statistics, MAUP and spatial fairness, spatial epidemiology (especially dengue), urban mobility, and deep learning for remote sensing. Every number comes from the source abstracts or the digest record of 11 December 2026; where a detail is not stated in the source, it is marked as unavailable rather than guessed.",
+        "zh": "涵蓋範圍：GIScience、GeoAI、自主 GIS 與 LLM 地理資訊代理人、空間統計、MAUP 與空間公平性、空間流行病學（特別是登革熱）、都市移動性，以及遙感深度學習。所有數字均來自原始摘要或 2026 年 12 月 11 日的速報紀錄；來源未提及的細節會標示為「未提供」，不會憑空推測。"
+      },
+      "title": {
+        "en": "GIScience Digest — 11 December 2026 — Detailed Edition",
+        "zh": "GIScience 速報 — 2026 年 12 月 11 日 — 詳細版"
+      }
+    }
+  ]
+}

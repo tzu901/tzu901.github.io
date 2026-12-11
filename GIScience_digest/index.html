@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-appearance="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIScience Digest &amp; PhD Watch</title>
+<meta name="description" content="Journal-style record of the GIScience digest and the PhD advisor &amp; scholarship watch.">
+<meta name="color-scheme" content="dark light">
+<script>
+(function(){var a;try{a=localStorage.getItem("gdw-appearance")}catch(e){}
+if(a==="system")a=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+if(a==="light"||a==="dark")document.documentElement.setAttribute("data-appearance",a)})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23FF6A3D' stroke-opacity='.4' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23FF6A3D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<!-- Fonts load without blocking render (media swap), so a hung font CDN never leaves the page blank. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap"></noscript>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#view" data-i18n="skip">Skip to content</a>
+
+<header class="hud mono" id="hud">
+  <div class="wrap hud-bar">
+    <a class="brand" href="#/"><span class="pulse" aria-hidden="true"></span><span data-i18n="brand">GIScience Digest</span></a>
+    <nav id="nav" data-i18n-label="navLabel" aria-label="Sections">
+      <a href="#/" data-view="overview" data-i18n="navOverview">Overview</a>
+      <a href="#/digest" data-view="digest" data-i18n="navDigest">Digest</a>
+      <a href="#/phd" data-view="phd" data-i18n="navPhd">PhD Watch</a>
+      <a href="#/archive" data-view="archive" data-i18n="navArchive">Archive</a>
+    </nav>
+    <span class="coords" id="coords" data-coords>25.0330°N 121.5654°E</span>
+    <div class="seg" role="group" data-i18n-label="langLabel" aria-label="Language">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-Hant">中</button>
+    </div>
+    <div class="seg hud-appearance" role="group" data-i18n-label="appearanceLabel" aria-label="Appearance">
+      <button type="button" data-set-appearance="system" aria-pressed="false" data-i18n-title="appearanceSystem" title="System"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2.25a5.75 5.75 0 0 0 0 11.5z" fill="currentColor"/></svg><span class="sr-only" data-i18n="appearanceSystem">System</span></button>
+      <button type="button" data-set-appearance="light" aria-pressed="false" data-i18n-title="appearanceLight" title="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5v1.75M8 12.75v1.75M1.5 8h1.75M12.75 8h1.75M3.4 3.4l1.25 1.25M11.35 11.35l1.25 1.25M3.4 12.6l1.25-1.25M11.35 4.65l1.25-1.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="appearanceLight">Light</span></button>
+      <button type="button" data-set-appearance="dark" aria-pressed="true" data-i18n-title="appearanceDark" title="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.25 9.6A5.5 5.5 0 1 1 6.4 2.75a4.4 4.4 0 0 0 6.85 6.85z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span class="sr-only" data-i18n="appearanceDark">Dark</span></button>
+    </div>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="sheet"><span class="burger" aria-hidden="true"></span><span class="t">Menu</span></button>
+  </div>
+
+  <div class="sheet" id="sheet" data-lenis-prevent>
+    <div class="wrap">
+      <nav class="sheet-nav" data-i18n-label="navLabel" aria-label="Sections">
+        <a href="#/" data-view="overview"><span class="n" aria-hidden="true">01</span><span data-i18n="navOverview">Overview</span></a>
+        <a href="#/digest" data-view="digest"><span class="n" aria-hidden="true">02</span><span data-i18n="navDigest">Digest</span></a>
+        <a href="#/phd" data-view="phd"><span class="n" aria-hidden="true">03</span><span data-i18n="navPhd">PhD Watch</span></a>
+        <a href="#/archive" data-view="archive"><span class="n" aria-hidden="true">04</span><span data-i18n="navArchive">Archive</span></a>
+      </nav>
+      <div class="sheet-row">
+        <span class="sheet-label" id="sheet-appearance" data-i18n="appearanceLabel">Appearance</span>
+        <div class="seg" role="group" aria-labelledby="sheet-appearance">
+          <button type="button" data-set-appearance="system" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2.25a5.75 5.75 0 0 0 0 11.5z" fill="currentColor"/></svg><span data-i18n="appearanceSystem">System</span></button>
+          <button type="button" data-set-appearance="light" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5v1.75M8 12.75v1.75M1.5 8h1.75M12.75 8h1.75M3.4 3.4l1.25 1.25M11.35 11.35l1.25 1.25M3.4 12.6l1.25-1.25M11.35 4.65l1.25-1.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span data-i18n="appearanceLight">Light</span></button>
+          <button type="button" data-set-appearance="dark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.25 9.6A5.5 5.5 0 1 1 6.4 2.75a4.4 4.4 0 0 0 6.85 6.85z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-i18n="appearanceDark">Dark</span></button>
+        </div>
+      </div>
+      <p class="sheet-coords" data-coords>25.0330°N 121.5654°E</p>
+    </div>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"><p class="state loading">Loading…</p></main>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="assets/core.js"></script>
+<script src="assets/i18n.js"></script>
+<!-- viz.js loads d3, topojson, gsap and lenis itself (async), so content never waits on the CDN -->
+<script defer src="assets/viz.js"></script>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

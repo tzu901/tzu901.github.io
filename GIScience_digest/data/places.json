@@ -1,0 +1,116 @@
+{
+  "UT Austin": {
+    "lonlat": [
+      -97.735,
+      30.285
+    ],
+    "short": "UT AUSTIN",
+    "aliases": []
+  },
+  "University of Minnesota, Twin Cities": {
+    "lonlat": [
+      -93.227,
+      44.974
+    ],
+    "short": "UMN",
+    "aliases": [
+      "University of Minnesota"
+    ]
+  },
+  "Penn State": {
+    "lonlat": [
+      -77.86,
+      40.798
+    ],
+    "short": "PSU",
+    "aliases": []
+  },
+  "UIUC": {
+    "lonlat": [
+      -88.227,
+      40.102
+    ],
+    "short": "UIUC",
+    "aliases": []
+  },
+  "University of Washington": {
+    "lonlat": [
+      -122.308,
+      47.655
+    ],
+    "short": "UW",
+    "aliases": []
+  },
+  "UW-Madison": {
+    "lonlat": [
+      -89.412,
+      43.076
+    ],
+    "short": "UW–MADISON",
+    "aliases": []
+  },
+  "University of Maryland": {
+    "lonlat": [
+      -76.943,
+      38.986
+    ],
+    "short": "UMD",
+    "aliases": []
+  },
+  "MIT DUSP": {
+    "lonlat": [
+      -71.094,
+      42.36
+    ],
+    "short": "MIT",
+    "aliases": []
+  },
+  "University of Pennsylvania": {
+    "lonlat": [
+      -75.193,
+      39.952
+    ],
+    "short": "PENN",
+    "aliases": []
+  },
+  "UC Berkeley": {
+    "lonlat": [
+      -122.259,
+      37.872
+    ],
+    "short": "BERKELEY",
+    "aliases": []
+  },
+  "UC Santa Barbara": {
+    "lonlat": [
+      -119.849,
+      34.414
+    ],
+    "short": "UCSB",
+    "aliases": []
+  },
+  "NYU CUSP": {
+    "lonlat": [
+      -73.997,
+      40.729
+    ],
+    "short": "NYU",
+    "aliases": []
+  },
+  "SIU Carbondale": {
+    "lonlat": [
+      -89.219,
+      37.714
+    ],
+    "short": "SIU",
+    "aliases": []
+  },
+  "University of Tennessee, Knoxville": {
+    "lonlat": [
+      -83.929,
+      35.951
+    ],
+    "short": "UTK",
+    "aliases": []
+  }
+}
