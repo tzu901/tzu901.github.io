@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academia Sinica, Nankang campus | 3D VoxCity</title>
+  <meta name="description" content="A 3D voxel model of Academia Sinica’s Nankang campus and the 1 km around it, in 3 m blocks. Rotate it, zoom in and switch layers on and off.">
+  <meta property="og:title" content="Academia Sinica, Nankang campus | 3D VoxCity">
+  <meta property="og:description" content="The campus and 1 km around it, built from 3 m voxels.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tzu901.github.io/voxcity/">
+  <meta property="og:image" content="https://tzu901.github.io/voxcity/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://tzu901.github.io/voxcity/">
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://tzu901.github.io/voxcity/?lang=zh-tw">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/cubic-11.woff2?v=4" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="modulepreload" href="vendor/three.js">
+  <script type="module" src="app.js?v=4"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 data-i18n="title">Academia <br>Sinica</h1>
+      <p data-i18n="intro">The Nankang campus and 1 km around it, built from 3 m voxels. 6.01 km² in all.</p>
+    </header>
+
+    <button type="button" id="language" data-i18n="switchTo" lang="zh-Hant-TW">中文</button>
+
+    <div class="views" role="group" data-i18n-label="views" aria-label="Views">
+      <button type="button" data-view="overview" aria-pressed="true"><img src="images/view-overview.webp" width="160" height="160" alt=""><span data-i18n="overview">Overview</span></button>
+      <button type="button" data-view="campus" aria-pressed="false"><img src="images/view-campus.webp" width="160" height="160" alt=""><span data-i18n="campusView">Campus</span></button>
+      <button type="button" data-view="close" aria-pressed="false"><img src="images/view-close.webp" width="160" height="160" alt=""><span data-i18n="close">Close-up</span></button>
+    </div>
+
+    <section id="stage" data-i18n-label="stage" aria-label="3D model of Academia Sinica and its surroundings">
+      <p id="status" role="status" data-i18n="loading">Loading model</p>
+      <noscript><p id="noscript">Turn on JavaScript to see the model. 請開啟 JavaScript 以顯示模型。</p></noscript>
+    </section>
+
+    <div class="tools">
+      <div class="scale"><span id="scale-bar" aria-hidden="true"></span><span id="scale-text"></span></div>
+      <svg class="north" viewBox="0 0 64 64" width="64" height="64" role="img" data-i18n-label="compass" aria-label="North arrow, turns with the view">
+        <g id="needle"><path d="M31 52V28h-7l8-10 8 10h-7v24z"/><text id="north" x="32" y="9" data-i18n="north">N</text></g>
+      </svg>
+      <p class="hint" data-i18n="hint">Drag to rotate, Shift-drag to pan, scroll to zoom</p>
+      <div class="zoom" role="group" data-i18n-label="zoom" aria-label="Zoom">
+        <button type="button" id="reset" data-i18n="reset" data-i18n-label="resetLabel" aria-label="Reset view">Reset<span>&nbsp;view</span></button>
+        <button type="button" id="zoom-out" data-i18n-label="zoomOut" aria-label="Zoom out"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 5h10v2H1z"/></svg></button>
+        <button type="button" id="zoom-in" data-i18n-label="zoomIn" aria-label="Zoom in"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 5h4V1h2v4h4v2H7v4H5V7H1z"/></svg></button>
+      </div>
+    </div>
+
+    <section class="layers" aria-labelledby="layers-title">
+      <h2 id="layers-title" data-i18n="layers">Show or hide layers</h2>
+      <div role="group" aria-labelledby="layers-title">
+        <button type="button" data-layer="buildings" aria-pressed="true"><svg class="block" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><polygon class="l" points="11,17.5 20,22 20,31 11,26.5"/><polygon class="r" points="29,17.5 20,22 20,31 29,26.5"/><polygon class="t" points="20,13 29,17.5 20,22 11,17.5"/><polygon class="l" points="20,25.6 29,30.1 29,35.5 20,31"/><polygon class="r" points="38,25.6 29,30.1 29,35.5 38,31"/><polygon class="t" points="29,21.1 38,25.6 29,30.1 20,25.6"/><polygon class="l" points="2,22 11,26.5 11,35.5 2,31"/><polygon class="r" points="20,22 11,26.5 11,35.5 20,31"/><polygon class="t" points="11,17.5 20,22 11,26.5 2,22"/><polygon class="l" points="11,8.5 20,13 20,22 11,17.5"/><polygon class="r" points="29,8.5 20,13 20,22 29,17.5"/><polygon class="t" points="20,4 29,8.5 20,13 11,8.5"/><polygon class="l" points="2,13 11,17.5 11,26.5 2,22"/><polygon class="r" points="20,13 11,17.5 11,26.5 20,22"/><polygon class="t" points="11,8.5 20,13 11,17.5 2,13"/><polygon class="l" points="11,30.1 20,34.6 20,40 11,35.5"/><polygon class="r" points="29,30.1 20,34.6 20,40 29,35.5"/><polygon class="t" points="20,25.6 29,30.1 20,34.6 11,30.1"/></svg><span data-i18n="buildings">Buildings</span></button>
+        <button type="button" data-layer="canopy" aria-pressed="true"><svg class="block" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><polygon class="l" points="11,17.5 20,22 20,27.4 11,22.9"/><polygon class="r" points="29,17.5 20,22 20,27.4 29,22.9"/><polygon class="t" points="20,13 29,17.5 20,22 11,17.5"/><polygon class="l" points="20,18.4 29,22.9 29,31.9 20,27.4"/><polygon class="r" points="38,18.4 29,22.9 29,31.9 38,27.4"/><polygon class="t" points="29,13.9 38,18.4 29,22.9 20,18.4"/><polygon class="l" points="2,22 11,26.5 11,31.9 2,27.4"/><polygon class="r" points="20,22 11,26.5 11,31.9 20,27.4"/><polygon class="t" points="11,17.5 20,22 11,26.5 2,22"/><polygon class="l" points="11,26.5 20,31 20,36.4 11,31.9"/><polygon class="r" points="29,26.5 20,31 20,36.4 29,31.9"/><polygon class="t" points="20,22 29,26.5 20,31 11,26.5"/></svg><span data-i18n="canopy">Tree canopy (2026)</span></button>
+        <button type="button" data-layer="roads" aria-pressed="true"><svg class="block" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><polygon class="l" points="11,16.1 20,20.6 20,23.8 11,19.3"/><polygon class="r" points="29,16.1 20,20.6 20,23.8 29,19.3"/><polygon class="t" points="20,11.7 29,16.1 20,20.6 11,16.1"/><polygon class="l" points="20,20.6 29,25.1 29,28.3 20,23.8"/><polygon class="r" points="38,20.6 29,25.1 29,28.3 38,23.8"/><polygon class="t" points="29,16.1 38,20.6 29,25.1 20,20.6"/><polygon class="l" points="2,20.6 11,25.1 11,28.3 2,23.8"/><polygon class="r" points="20,20.6 11,25.1 11,28.3 20,23.8"/><polygon class="t" points="11,16.1 20,20.6 11,25.1 2,20.6"/><polygon class="l" points="11,25.1 20,29.6 20,32.8 11,28.3"/><polygon class="r" points="29,25.1 20,29.6 20,32.8 29,28.3"/><polygon class="t" points="20,20.6 29,25.1 20,29.6 11,25.1"/></svg><span data-i18n="roads">Roads</span></button>
+        <button type="button" data-layer="water" aria-pressed="true"><svg class="block" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><polygon class="l" points="11,16.1 20,20.6 20,23.8 11,19.3"/><polygon class="r" points="29,16.1 20,20.6 20,23.8 29,19.3"/><polygon class="t" points="20,11.7 29,16.1 20,20.6 11,16.1"/><polygon class="l" points="20,20.6 29,25.1 29,28.3 20,23.8"/><polygon class="r" points="38,20.6 29,25.1 29,28.3 38,23.8"/><polygon class="t" points="29,16.1 38,20.6 29,25.1 20,20.6"/><polygon class="l" points="2,20.6 11,25.1 11,28.3 2,23.8"/><polygon class="r" points="20,20.6 11,25.1 11,28.3 20,23.8"/><polygon class="t" points="11,16.1 20,20.6 11,25.1 2,20.6"/><polygon class="l" points="11,25.1 20,29.6 20,32.8 11,28.3"/><polygon class="r" points="29,25.1 20,29.6 20,32.8 29,28.3"/><polygon class="t" points="20,20.6 29,25.1 20,29.6 11,25.1"/></svg><span data-i18n="water">Rivers and water</span></button>
+        <button type="button" data-layer="campus" aria-pressed="true"><svg class="block" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><polygon class="edge" points="20,22 38,31 20,40 2,31" transform="translate(0 -11)"/></svg><span data-i18n="campus">Campus boundary</span></button>
+        <button type="button" data-layer="grid" aria-pressed="true"><svg class="block" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><polygon class="l" points="11,13 20,17.5 20,26.5 11,22"/><polygon class="r" points="29,13 20,17.5 20,26.5 29,22"/><polygon class="t" points="20,8.5 29,13 20,17.5 11,13"/><polygon class="l" points="20,17.5 29,22 29,31 20,26.5"/><polygon class="r" points="38,17.5 29,22 29,31 38,26.5"/><polygon class="t" points="29,13 38,17.5 29,22 20,17.5"/><polygon class="l" points="2,17.5 11,22 11,31 2,26.5"/><polygon class="r" points="20,17.5 11,22 11,31 20,26.5"/><polygon class="t" points="11,13 20,17.5 11,22 2,17.5"/><polygon class="l" points="11,22 20,26.5 20,35.5 11,31"/><polygon class="r" points="29,22 20,26.5 20,35.5 29,31"/><polygon class="t" points="20,17.5 29,22 20,26.5 11,22"/></svg><span data-i18n="grid">3 m grid</span></button>
+      </div>
+    </section>
+
+    <footer><span data-i18n="credit">Some roads and waterways ©</span> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></footer>
+  </main>
+  <script src="i18n.js?v=4"></script>
+</body>
+</html>
