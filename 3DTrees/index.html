@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F1ECDF">
+<meta name="description" content="26,639 surveyed trees in two districts of Taipei, each standing where it grows and as tall as it was measured.">
+<title>Trees of Taipei</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/alegreya-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="atlas.css">
+<script defer src="data.js"></script>
+<script defer src="vendor/maplibre-gl.js"></script>
+<script defer src="vendor/deck.js"></script>
+<script defer src="atlas.js"></script>
+</head>
+<body>
+<div id="map" role="region" aria-label="Map of trees in Taipei"></div>
+
+<aside class="sheet" id="sheet" aria-label="Find trees">
+  <h1 id="title">Trees of Daan</h1>
+  <div class="words" id="areas" role="group" aria-label="District">
+    <button type="button" data-area="大安區" aria-pressed="true">Daan</button>
+    <button type="button" data-area="萬華區" aria-pressed="false">Wanhua</button>
+    <button type="button" data-area="city" aria-pressed="false">All districts</button>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <button type="button" id="fold" aria-expanded="false" aria-controls="find">Find trees</button>
+
+  <div id="find">
+    <div id="treeView">
+      <section aria-labelledby="h-color">
+        <h2 id="h-color">Color</h2>
+        <div class="words" id="colors" role="group" aria-labelledby="h-color">
+          <button type="button" data-c="natural" aria-pressed="true">Form</button>
+          <button type="button" data-c="height" aria-pressed="false">Height</button>
+          <button type="button" data-c="dbh" aria-pressed="false">Trunk</button>
+          <button type="button" data-c="carbon" aria-pressed="false">Carbon</button>
+        </div>
+        <div id="legend"></div>
+      </section>
+      <section aria-labelledby="h-height">
+        <h2 id="h-height">Height <output id="hLabel"></output></h2>
+        <div class="hist" id="hist">
+          <svg viewBox="0 0 350 52" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <u class="lo" aria-hidden="true"></u><u class="hi" aria-hidden="true"></u>
+          <input type="range" id="hMin" min="0" max="35" value="0" aria-label="Shortest tree, in meters">
+          <input type="range" id="hMax" min="0" max="35" value="35" aria-label="Tallest tree, in meters">
+        </div>
+        <p class="ends" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>35 m</span></p>
+      </section>
+      <section aria-labelledby="h-source">
+        <h2 id="h-source">Where they stand</h2>
+        <div class="checks">
+          <label><input type="checkbox" id="srcStreet" checked><span>On streets</span> <b id="streetCount"></b></label>
+          <label><input type="checkbox" id="srcPark" checked><span>In parks</span> <b id="parkCount"></b></label>
+        </div>
+      </section>
+      <section aria-labelledby="h-species">
+        <h2 id="h-species">Species <button type="button" class="link" id="clearSp" hidden>Show all</button></h2>
+        <input id="q" type="search" placeholder="Search" aria-label="Search species" autocomplete="off">
+        <ul id="species" class="rows"></ul>
+      </section>
+    </div>
+    <div id="cityView" hidden>
+      <section aria-labelledby="h-metric">
+        <h2 id="h-metric">Count</h2>
+        <div class="words" id="metric" role="group" aria-labelledby="h-metric">
+          <button type="button" data-m="total" aria-pressed="true">All trees</button>
+          <button type="button" data-m="street" aria-pressed="false">On streets</button>
+          <button type="button" data-m="park" aria-pressed="false">In parks</button>
+        </div>
+        <ol id="ranking" class="rows"></ol>
+      </section>
+    </div>
+    <p class="last"><button type="button" class="link" id="aboutBtn">About the data</button><button type="button" class="link" id="exportBtn">Download CSV</button></p>
+  </div>
+</aside>
+
+<div class="modes words" id="modes" role="group" aria-label="Show as">
+  <button type="button" data-mode="trees" aria-pressed="true">Trees</button>
+  <button type="button" data-mode="points" aria-pressed="false">Points</button>
+  <button type="button" data-mode="density" aria-pressed="false">Density</button>
+  <label id="radiusLabel" hidden><span>within</span> <select id="hexRadius" aria-label="Size of each cell"><option value="50">50 m</option><option value="100" selected>100 m</option><option value="200">200 m</option></select></label>
+</div>
+
+<div class="caption">
+  <label id="spotWrap"><select id="spotSelect" aria-label="Go to"></select></label>
+  <p id="placeName" hidden></p>
+  <p class="credit">Buildings and streets © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://openmaptiles.org" target="_blank" rel="noopener">OpenMapTiles</a>, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a></p>
+</div>
+
+<div class="view" role="group" aria-label="View">
+  <button type="button" data-v="in" aria-label="Closer">+</button>
+  <button type="button" data-v="out" aria-label="Further away">−</button>
+  <button type="button" data-v="top">From above</button>
+  <button type="button" data-v="walk">On the street</button>
+  <button type="button" data-v="orbit" aria-pressed="false">Turn</button>
+  <button type="button" data-v="reset">Reset</button>
+</div>
+
+<article class="label" id="tag" hidden aria-live="polite">
+  <button type="button" id="closeTag" aria-label="Close">×</button>
+  <p class="no" id="treeId"></p>
+  <h2></h2>
+  <p class="where"></p>
+  <svg viewBox="0 0 240 132" role="img"></svg>
+  <dl></dl>
+  <p class="flag" hidden></p>
+  <p class="acts"><button type="button" class="link" id="focusTree">Stand beside it</button><button type="button" class="link" id="onlyThis">Only this species</button></p>
+</article>
+
+<p id="notice" role="status" data-busy>Unrolling the map</p>
+<p id="empty" hidden>No tree fits all of that. <button type="button" class="link" id="emptyReset">Start over</button></p>
+
+<dialog id="about" aria-labelledby="h-about">
+  <button type="button" id="closeAbout" aria-label="Close">×</button>
+  <h2 id="h-about" tabindex="-1" autofocus>About the data</h2>
+  <h3>What is mapped</h3>
+  <p>Taipei’s tree survey gives totals for twelve districts and a record for every tree in two of them: 19,287 in Daan and 7,352 in Wanhua. Daan’s records fall 2,193 short of its reported total of 21,480. Common English names are used where there is one; other names are romanized.</p>
+  <h3>What is drawn</h3>
+  <p>Height comes from the survey. So does the trunk: its diameter is the measured girth divided by π. The survey has no crown width, so crowns are drawn from the height and form of each species, and cannot be used to work out shade or canopy cover. Taiwan golden-rain trees are shown in flower.</p>
+  <h3>Carbon</h3>
+  <p>The original Daan carbon figures used tree height where the trunk diameter belonged. Here they are worked out again from the girth, with the original coefficient for each species and the original default where one is missing. The unit is taken to be metric tonnes of standing stock; the source does not say whether it means carbon or CO₂. The original values are kept in the download.</p>
+  <h3>Odd values</h3>
+  <p>Heights outside 0 to 35 m and girths outside 0 to 800 cm are treated as recording errors. Those trees are drawn at a stand-in size and left out of the statistics. Buildings with no height in OpenStreetMap are drawn 6 m tall.</p>
+  <h3>Made with</h3>
+  <p>MapLibre GL JS and deck.gl. The density view follows Kepler.gl. This is a new version of the <a href="https://jph1029.github.io/final_1/tree3d.html" target="_blank" rel="noopener">Taipei tree 3D map</a>.</p>
+</dialog>
+</body>
+</html>
